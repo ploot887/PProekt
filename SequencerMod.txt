@@ -1,0 +1,4130 @@
+SequencerMod
+├── build
+│   ├── classes
+│   │   └── java
+│   │       ├── client
+│   │       │   ├── client-sequencermod-refmap.json
+│   │       │   └── seq
+│   │       │       └── sequencermod
+│   │       │           ├── SequencerModDataGenerator.class
+│   │       │           ├── client
+│   │       │           │   ├── gui
+│   │       │           │   │   └── SequencerScreen.class
+│   │       │           │   ├── morph
+│   │       │           │   │   ├── MorphClientTicker.class
+│   │       │           │   │   └── MorphManagerClient.class
+│   │       │           │   ├── player
+│   │       │           │   │   ├── SimpleSequencePlayerClient$Info.class
+│   │       │           │   │   └── SimpleSequencePlayerClient.class
+│   │       │           │   ├── storage
+│   │       │           │   │   ├── PresetStorage$1.class
+│   │       │           │   │   └── PresetStorage.class
+│   │       │           │   └── ui
+│   │       │           │       ├── PresetStorage$1.class
+│   │       │           │       ├── PresetStorage.class
+│   │       │           │       ├── SequencePreset$Step.class
+│   │       │           │       ├── SequencePreset.class
+│   │       │           │       ├── SequencerMainScreen$1.class
+│   │       │           │       ├── SequencerMainScreen$2.class
+│   │       │           │       ├── SequencerMainScreen$ButtonRowEntry.class
+│   │       │           │       ├── SequencerMainScreen$ContextMenu.class
+│   │       │           │       ├── SequencerMainScreen$ControlEntry.class
+│   │       │           │       ├── SequencerMainScreen$ControlPanelList.class
+│   │       │           │       ├── SequencerMainScreen$DualButtonRowEntry.class
+│   │       │           │       ├── SequencerMainScreen$FileInfo.class
+│   │       │           │       ├── SequencerMainScreen$KeyConfig.class
+│   │       │           │       ├── SequencerMainScreen$LabeledFieldEntry.class
+│   │       │           │       ├── SequencerMainScreen$MenuItem.class
+│   │       │           │       ├── SequencerMainScreen$MorphEntry.class
+│   │       │           │       ├── SequencerMainScreen$MorphList.class
+│   │       │           │       ├── SequencerMainScreen$MorphPickerEntry.class
+│   │       │           │       ├── SequencerMainScreen$PresetEntry.class
+│   │       │           │       ├── SequencerMainScreen$PresetList.class
+│   │       │           │       ├── SequencerMainScreen$PreviewState.class
+│   │       │           │       ├── SequencerMainScreen$Section.class
+│   │       │           │       ├── SequencerMainScreen$StepEntry.class
+│   │       │           │       ├── SequencerMainScreen$StepList.class
+│   │       │           │       ├── SequencerMainScreen$StepsSnapshot.class
+│   │       │           │       ├── SequencerMainScreen$Tab.class
+│   │       │           │       ├── SequencerMainScreen$UiConfig$UIPreviewState.class
+│   │       │           │       ├── SequencerMainScreen$UiConfig.class
+│   │       │           │       ├── SequencerMainScreen$WaitingKey.class
+│   │       │           │       ├── SequencerMainScreen.class
+│   │       │           │       ├── SimpleSequencePlayerClient$PlaybackInfo.class
+│   │       │           │       └── SimpleSequencePlayerClient.class
+│   │       │           ├── commander
+│   │       │           │   └── command
+│   │       │           │       └── ForIncCommand.class
+│   │       │           ├── core
+│   │       │           │   ├── client
+│   │       │           │   │   └── SequencerModClient.class
+│   │       │           │   ├── gui
+│   │       │           │   │   ├── GuiElement.class
+│   │       │           │   │   ├── GuiModelRenderer.class
+│   │       │           │   │   ├── GuiPanelBase.class
+│   │       │           │   │   ├── GuiScreenBase.class
+│   │       │           │   │   └── GuiScrollElement.class
+│   │       │           │   └── network
+│   │       │           │       └── CoreClientNetwork.class
+│   │       │           ├── emote
+│   │       │           │   └── client
+│   │       │           │       └── gui
+│   │       │           │           └── GuiEmotesScreen.class
+│   │       │           ├── extendedreach
+│   │       │           │   └── ExtendedReachClient.class
+│   │       │           ├── mixin
+│   │       │           │   ├── client
+│   │       │           │   │   ├── ExampleClientMixin.class
+│   │       │           │   │   ├── extendedreach
+│   │       │           │   │   │   ├── ClientPlayerInteractionManagerMixin.class
+│   │       │           │   │   │   └── GameRendererMixin.class
+│   │       │           │   │   └── morph
+│   │       │           │   │       └── PlayerEntityRendererWrapMixin.class
+│   │       │           │   ├── morph
+│   │       │           │   │   ├── EntityRenderDispatcherMixin.class
+│   │       │           │   │   └── LivingEntityRendererMixin.class
+│   │       │           │   ├── render
+│   │       │           │   │   ├── DebugCancelRendererMixin.class
+│   │       │           │   │   ├── LivingEntityRendererProbeMixin.class
+│   │       │           │   │   └── PlayerEntityRendererMixin.class
+│   │       │           │   └── ui
+│   │       │           │       └── TitleScreenMixin.class
+│   │       │           ├── morph
+│   │       │           │   └── client
+│   │       │           │       ├── gui
+│   │       │           │       │   └── GuiCreativeMorphsScreen.class
+│   │       │           │       └── render
+│   │       │           │           └── PlayerRendererWrapper.class
+│   │       │           └── net
+│   │       │               ├── SequencerNetClient.class
+│   │       │               └── SequencerNetworkingClient.class
+│   │       └── main
+│   │           ├── seq
+│   │           │   └── sequencermod
+│   │           │       ├── SequencePreset$Step.class
+│   │           │       ├── SequencePreset.class
+│   │           │       ├── annotations
+│   │           │       │   └── ParametersAreNonnullByDefault.class
+│   │           │       ├── betterlights
+│   │           │       │   ├── block
+│   │           │       │   │   ├── GlowingBricksBlock.class
+│   │           │       │   │   ├── LightBlock.class
+│   │           │       │   │   ├── LightProviderBlock.class
+│   │           │       │   │   └── package-info.class
+│   │           │       │   ├── blockentity
+│   │           │       │   │   ├── LampLightBlockEntity.class
+│   │           │       │   │   └── package-info.class
+│   │           │       │   └── registry
+│   │           │       │       ├── BetterLightsRegistry.class
+│   │           │       │       └── package-info.class
+│   │           │       ├── blockbuster
+│   │           │       │   ├── api
+│   │           │       │   │   ├── Model.class
+│   │           │       │   │   └── ModelPack.class
+│   │           │       │   ├── client
+│   │           │       │   │   └── gui
+│   │           │       │   │       ├── GuiModelEditorPanel.class
+│   │           │       │   │       └── GuiRecordingEditorPanel.class
+│   │           │       │   ├── network
+│   │           │       │   │   ├── BbPackets.class
+│   │           │       │   │   ├── ProfilesPacket.class
+│   │           │       │   │   ├── RecordUpdatePacket.class
+│   │           │       │   │   ├── RequestLengthPacket.class
+│   │           │       │   │   ├── SceneControlPacket.class
+│   │           │       │   │   ├── SceneLengthPacket.class
+│   │           │       │   │   └── package-info.class
+│   │           │       │   ├── particles
+│   │           │       │   │   └── GuiSnowstormEditor.class
+│   │           │       │   └── timeline
+│   │           │       │       ├── GuiRecordTimeline$Clip.class
+│   │           │       │       ├── GuiRecordTimeline.class
+│   │           │       │       └── package-info.class
+│   │           │       ├── chameleon
+│   │           │       │   ├── animation
+│   │           │       │   │   ├── ActionConfig.class
+│   │           │       │   │   ├── ActionsConfig.class
+│   │           │       │   │   └── package-info.class
+│   │           │       │   ├── api
+│   │           │       │   │   └── ChameleonFactory.class
+│   │           │       │   ├── molang
+│   │           │       │   │   └── MolangParser.class
+│   │           │       │   └── network
+│   │           │       │       ├── ChameleonPackets.class
+│   │           │       │       ├── ModelsPacket.class
+│   │           │       │       ├── RequestModelsPacket.class
+│   │           │       │       └── SyncActionsPacket.class
+│   │           │       ├── commander
+│   │           │       │   ├── command
+│   │           │       │   │   ├── ForInCommand.class
+│   │           │       │   │   └── package-info.class
+│   │           │       │   └── preproc
+│   │           │       │       └── CommandPreprocessor.class
+│   │           │       ├── core
+│   │           │       │   ├── SequencerMod.class
+│   │           │       │   ├── config
+│   │           │       │   │   ├── ConfigKey$Scope.class
+│   │           │       │   │   ├── ConfigKey.class
+│   │           │       │   │   ├── ConfigManager.class
+│   │           │       │   │   └── PermissionFactory.class
+│   │           │       │   ├── network
+│   │           │       │   │   ├── CoreClientHandlers.class
+│   │           │       │   │   ├── CoreNetwork.class
+│   │           │       │   │   ├── CorePackets.class
+│   │           │       │   │   ├── CoreServerHandlers.class
+│   │           │       │   │   ├── IByteBufSerializable.class
+│   │           │       │   │   ├── INbtSerializable.class
+│   │           │       │   │   └── package-info.class
+│   │           │       │   └── utils
+│   │           │       │       ├── ColorUtils.class
+│   │           │       │       ├── InterpolationUtils.class
+│   │           │       │       ├── JsonUtils.class
+│   │           │       │       ├── MathUtils.class
+│   │           │       │       ├── ResourceUtils.class
+│   │           │       │       └── package-info.class
+│   │           │       ├── emote
+│   │           │       │   ├── bobj
+│   │           │       │   │   ├── BOBJData.class
+│   │           │       │   │   ├── BOBJLoader.class
+│   │           │       │   │   └── package-info.class
+│   │           │       │   └── network
+│   │           │       │       ├── ClientToServerPlayEmotePacket.class
+│   │           │       │       ├── EmoteGameModePacket.class
+│   │           │       │       ├── EmotePackets.class
+│   │           │       │       ├── ServerToClientBroadcastEmotePacket.class
+│   │           │       │       └── package-info.class
+│   │           │       ├── extendedreach
+│   │           │       │   ├── BlockReach.class
+│   │           │       │   ├── config
+│   │           │       │   │   ├── ExtendedReachConfig.class
+│   │           │       │   │   └── package-info.class
+│   │           │       │   ├── network
+│   │           │       │   │   └── ExtendedReachPackets.class
+│   │           │       │   └── package-info.class
+│   │           │       ├── mixin
+│   │           │       │   ├── ExampleMixin.class
+│   │           │       │   ├── PlayerEntityComponentDataMixin.class
+│   │           │       │   └── extendedreach
+│   │           │       │       ├── ServerPlayNetworkHandlerMixin.class
+│   │           │       │       └── ServerPlayerInteractionManagerMixin.class
+│   │           │       ├── morph
+│   │           │       │   ├── api
+│   │           │       │   │   ├── ICosmeticComponent.class
+│   │           │       │   │   ├── IModelRendererComponent.class
+│   │           │       │   │   ├── IMorphingComponent.class
+│   │           │       │   │   ├── Morph.class
+│   │           │       │   │   ├── MorphManager$Factory.class
+│   │           │       │   │   ├── MorphManager.class
+│   │           │       │   │   ├── MorphUtils.class
+│   │           │       │   │   └── package-info.class
+│   │           │       │   ├── client
+│   │           │       │   │   └── KeyboardHandler.class
+│   │           │       │   ├── network
+│   │           │       │   │   ├── ClientToServerRequestListPacket.class
+│   │           │       │   │   ├── ClientToServerSelectMorphPacket.class
+│   │           │       │   │   ├── NetIds.class
+│   │           │       │   │   ├── ServerToClientApplyMorphPacket.class
+│   │           │       │   │   ├── ServerToClientBlacklistPacket.class
+│   │           │       │   │   ├── ServerToClientSyncSettingsPacket.class
+│   │           │       │   │   └── package-info.class
+│   │           │       │   └── storage
+│   │           │       │       ├── CosmeticComponentImpl.class
+│   │           │       │       ├── ModelRendererComponentImpl.class
+│   │           │       │       ├── MorphingComponentImpl.class
+│   │           │       │       └── package-info.class
+│   │           │       ├── net
+│   │           │       │   ├── SequencerNet.class
+│   │           │       │   └── SequencerNetworking.class
+│   │           │       └── sequencer
+│   │           │           ├── Sequence$Step$ClearMorph.class
+│   │           │           ├── Sequence$Step$Effect.class
+│   │           │           ├── Sequence$Step$Message.class
+│   │           │           ├── Sequence$Step$Morph.class
+│   │           │           ├── Sequence$Step$Sound.class
+│   │           │           ├── Sequence$Step$Wait.class
+│   │           │           ├── Sequence$Step.class
+│   │           │           ├── Sequence.class
+│   │           │           ├── SequenceJsonLoader.class
+│   │           │           ├── SequenceRegistry.class
+│   │           │           ├── SequenceRunnerManager$Active.class
+│   │           │           └── SequenceRunnerManager.class
+│   │           └── sequencermod-refmap.json
+│   ├── generated
+│   │   └── sources
+│   │       ├── annotationProcessor
+│   │       │   └── java
+│   │       │       ├── client
+│   │       │       └── main
+│   │       └── headers
+│   │           └── java
+│   │               ├── client
+│   │               └── main
+│   ├── loom-cache
+│   │   ├── mixin-map-net.fabricmc.yarn.1_20_1.1.20.1+build.10-v2.client.tiny
+│   │   └── mixin-map-net.fabricmc.yarn.1_20_1.1.20.1+build.10-v2.main.tiny
+│   ├── resources
+│   │   ├── client
+│   │   │   └── sequencermod.client.mixins.json
+│   │   └── main
+│   │       ├── assets
+│   │       │   └── sequencermod
+│   │       │       ├── blockstates
+│   │       │       │   └── glowing_bricks.json
+│   │       │       ├── icon.png
+│   │       │       ├── lang
+│   │       │       │   └── en_us.json
+│   │       │       └── models
+│   │       │           ├── block
+│   │       │           │   └── glowing_bricks.json
+│   │       │           └── item
+│   │       │               └── glowing_bricks.json
+│   │       ├── data
+│   │       │   └── sequencermod
+│   │       │       ├── loot_tables
+│   │       │       │   └── blocks
+│   │       │       │       └── glowing_bricks.json
+│   │       │       ├── recipes
+│   │       │       │   └── glowing_bricks.json
+│   │       │       └── sequences
+│   │       │           ├── demo_basic.json
+│   │       │           └── zombie_then_spider.json
+│   │       ├── fabric.mod.json
+│   │       ├── log4j2.xml
+│   │       ├── pack.mcmeta
+│   │       └── sequencermod.mixins.json
+│   └── tmp
+│       ├── compileClientJava
+│       │   └── previous-compilation-data.bin
+│       └── compileJava
+│           └── previous-compilation-data.bin
+├── build.gradle
+├── gradle.properties
+├── run
+│   ├── .mixin.out
+│   │   ├── audit
+│   │   │   ├── mixin_implementation_report.csv
+│   │   │   └── mixin_implementation_report.txt
+│   │   └── class
+│   │       └── net
+│   │           ├── fabricmc
+│   │           │   └── fabric
+│   │           │       └── mixin
+│   │           │           ├── client
+│   │           │           │   ├── keybinding
+│   │           │           │   │   └── KeyBindingAccessor.class
+│   │           │           │   ├── particle
+│   │           │           │   │   ├── ParticleManagerAccessor$SimpleSpriteProviderAccessor.class
+│   │           │           │   │   └── ParticleManagerAccessor.class
+│   │           │           │   ├── rendering
+│   │           │           │   │   ├── DimensionEffectsAccessor.class
+│   │           │           │   │   ├── EntityModelLayersAccessor.class
+│   │           │           │   │   └── LivingEntityRendererAccessor.class
+│   │           │           │   └── sound
+│   │           │           │       └── SoundInstanceMixin.class
+│   │           │           ├── command
+│   │           │           │   ├── ArgumentTypesAccessor.class
+│   │           │           │   ├── EntitySelectorOptionsAccessor.class
+│   │           │           │   └── HelpCommandAccessor.class
+│   │           │           ├── content
+│   │           │           │   └── registry
+│   │           │           │       ├── AxeItemAccessor.class
+│   │           │           │       ├── HoeItemAccessor.class
+│   │           │           │       ├── ShovelItemAccessor.class
+│   │           │           │       └── VillagerEntityAccessor.class
+│   │           │           ├── event
+│   │           │           │   └── interaction
+│   │           │           │       └── client
+│   │           │           │           └── KeyBindingAccessor.class
+│   │           │           ├── gamerule
+│   │           │           │   ├── GameRuleCommandAccessor.class
+│   │           │           │   ├── GameRulesAccessor.class
+│   │           │           │   ├── GameRulesBooleanRuleAccessor.class
+│   │           │           │   ├── GameRulesIntRuleAccessor.class
+│   │           │           │   └── client
+│   │           │           │       └── EditGameRulesScreenAccessor.class
+│   │           │           ├── itemgroup
+│   │           │           │   └── ItemGroupAccessor.class
+│   │           │           ├── lookup
+│   │           │           │   └── BlockEntityTypeAccessor.class
+│   │           │           ├── loot
+│   │           │           │   ├── LootPoolAccessor.class
+│   │           │           │   └── LootTableAccessor.class
+│   │           │           ├── networking
+│   │           │           │   ├── accessor
+│   │           │           │   │   ├── CustomPayloadC2SPacketAccessor.class
+│   │           │           │   │   ├── EntityTrackerAccessor.class
+│   │           │           │   │   ├── LoginQueryResponseC2SPacketAccessor.class
+│   │           │           │   │   ├── ServerLoginNetworkHandlerAccessor.class
+│   │           │           │   │   ├── ServerPlayNetworkHandlerAccessor.class
+│   │           │           │   │   └── ThreadedAnvilChunkStorageAccessor.class
+│   │           │           │   └── client
+│   │           │           │       └── accessor
+│   │           │           │           ├── ClientLoginNetworkHandlerAccessor.class
+│   │           │           │           └── MinecraftClientAccessor.class
+│   │           │           ├── object
+│   │           │           │   └── builder
+│   │           │           │       ├── AbstractBlockAccessor.class
+│   │           │           │       ├── AbstractBlockSettingsAccessor.class
+│   │           │           │       ├── CriteriaAccessor.class
+│   │           │           │       └── DefaultAttributeRegistryAccessor.class
+│   │           │           ├── registry
+│   │           │           │   └── sync
+│   │           │           │       ├── DebugChunkGeneratorAccessor.class
+│   │           │           │       └── RegistriesAccessor.class
+│   │           │           ├── renderer
+│   │           │           │   └── client
+│   │           │           │       └── BakedModelMixin.class
+│   │           │           ├── rendering
+│   │           │           │   └── data
+│   │           │           │       └── attachment
+│   │           │           │           └── WorldViewMixin.class
+│   │           │           ├── screen
+│   │           │           │   └── ScreenAccessor.class
+│   │           │           ├── screenhandler
+│   │           │           │   └── NamedScreenHandlerFactoryMixin.class
+│   │           │           └── transfer
+│   │           │               └── BucketItemAccessor.class
+│   │           └── minecraft
+│   │               ├── Bootstrap.class
+│   │               ├── advancement
+│   │               │   ├── PlayerAdvancementTracker.class
+│   │               │   └── criterion
+│   │               │       └── Criteria.class
+│   │               ├── block
+│   │               │   ├── AbstractBlock$Settings.class
+│   │               │   ├── AbstractBlock.class
+│   │               │   ├── BeehiveBlock.class
+│   │               │   ├── Block.class
+│   │               │   ├── BlockState.class
+│   │               │   ├── DetectorRailBlock.class
+│   │               │   ├── DropperBlock.class
+│   │               │   ├── FireBlock.class
+│   │               │   ├── Oxidizable.class
+│   │               │   └── entity
+│   │               │       ├── AbstractFurnaceBlockEntity.class
+│   │               │       ├── BlockEntity.class
+│   │               │       ├── BlockEntityType.class
+│   │               │       ├── BrewingStandBlockEntity.class
+│   │               │       ├── ChiseledBookshelfBlockEntity$Anonymous$caba6be05481419da70f1b79de03fdb6.class
+│   │               │       ├── ChiseledBookshelfBlockEntity.class
+│   │               │       ├── HopperBlockEntity.class
+│   │               │       └── LootableContainerBlockEntity.class
+│   │               ├── client
+│   │               │   ├── Keyboard.class
+│   │               │   ├── MinecraftClient.class
+│   │               │   ├── Mouse.class
+│   │               │   ├── color
+│   │               │   │   ├── block
+│   │               │   │   │   └── BlockColors.class
+│   │               │   │   └── item
+│   │               │   │       └── ItemColors.class
+│   │               │   ├── font
+│   │               │   │   └── FontManager.class
+│   │               │   ├── gl
+│   │               │   │   ├── ShaderProgram$1.class
+│   │               │   │   └── ShaderProgram.class
+│   │               │   ├── gui
+│   │               │   │   ├── hud
+│   │               │   │   │   ├── DebugHud.class
+│   │               │   │   │   └── InGameHud.class
+│   │               │   │   ├── screen
+│   │               │   │   │   ├── Screen.class
+│   │               │   │   │   ├── ingame
+│   │               │   │   │   │   ├── CreativeInventoryScreen.class
+│   │               │   │   │   │   └── HangingSignEditScreen.class
+│   │               │   │   │   └── world
+│   │               │   │   │       ├── CreateWorldScreen.class
+│   │               │   │   │       └── EditGameRulesScreen.class
+│   │               │   │   └── tooltip
+│   │               │   │       └── TooltipComponent.class
+│   │               │   ├── network
+│   │               │   │   ├── ClientCommandSource.class
+│   │               │   │   ├── ClientLoginNetworkHandler.class
+│   │               │   │   ├── ClientPlayNetworkHandler.class
+│   │               │   │   ├── ClientPlayerEntity.class
+│   │               │   │   ├── ClientPlayerInteractionManager.class
+│   │               │   │   └── message
+│   │               │   │       └── MessageHandler.class
+│   │               │   ├── option
+│   │               │   │   ├── GameOptions.class
+│   │               │   │   └── KeyBinding.class
+│   │               │   ├── particle
+│   │               │   │   ├── BlockDustParticle.class
+│   │               │   │   ├── ParticleManager$SimpleSpriteProvider.class
+│   │               │   │   └── ParticleManager.class
+│   │               │   ├── render
+│   │               │   │   ├── DimensionEffects.class
+│   │               │   │   ├── GameRenderer.class
+│   │               │   │   ├── RenderLayers.class
+│   │               │   │   ├── TexturedRenderLayers.class
+│   │               │   │   ├── WorldRenderer.class
+│   │               │   │   ├── block
+│   │               │   │   │   ├── BlockModelRenderer.class
+│   │               │   │   │   ├── BlockRenderManager.class
+│   │               │   │   │   ├── FluidRenderer.class
+│   │               │   │   │   └── entity
+│   │               │   │   │       └── BlockEntityRendererFactories.class
+│   │               │   │   ├── chunk
+│   │               │   │   │   ├── ChunkBuilder$BuiltChunk$RebuildTask.class
+│   │               │   │   │   ├── ChunkRendererRegion.class
+│   │               │   │   │   └── ChunkRendererRegionBuilder.class
+│   │               │   │   ├── entity
+│   │               │   │   │   ├── EntityRenderDispatcher.class
+│   │               │   │   │   ├── EntityRenderers.class
+│   │               │   │   │   ├── LivingEntityRenderer.class
+│   │               │   │   │   ├── feature
+│   │               │   │   │   │   ├── ArmorFeatureRenderer.class
+│   │               │   │   │   │   └── CapeFeatureRenderer.class
+│   │               │   │   │   └── model
+│   │               │   │   │       ├── EntityModelLayers.class
+│   │               │   │   │       └── EntityModels.class
+│   │               │   │   ├── item
+│   │               │   │   │   ├── BuiltinModelItemRenderer.class
+│   │               │   │   │   ├── HeldItemRenderer.class
+│   │               │   │   │   ├── ItemModels.class
+│   │               │   │   │   └── ItemRenderer.class
+│   │               │   │   └── model
+│   │               │   │       ├── BakedModel.class
+│   │               │   │       ├── BakedModelManager.class
+│   │               │   │       ├── ModelLoader$BakerImpl.class
+│   │               │   │       ├── ModelLoader.class
+│   │               │   │       ├── MultipartBakedModel.class
+│   │               │   │       └── WeightedBakedModel.class
+│   │               │   ├── resource
+│   │               │   │   ├── DefaultClientResourcePackProvider.class
+│   │               │   │   └── language
+│   │               │   │       └── LanguageManager.class
+│   │               │   ├── sound
+│   │               │   │   ├── SoundInstance.class
+│   │               │   │   ├── SoundManager.class
+│   │               │   │   └── SoundSystem.class
+│   │               │   ├── texture
+│   │               │   │   ├── SpriteAtlasTexture.class
+│   │               │   │   └── TextureManager.class
+│   │               │   └── world
+│   │               │       ├── ClientChunkManager.class
+│   │               │       ├── ClientWorld$ClientEntityHandler.class
+│   │               │       └── ClientWorld.class
+│   │               ├── command
+│   │               │   ├── EntitySelectorOptions.class
+│   │               │   ├── EntitySelectorReader.class
+│   │               │   └── argument
+│   │               │       └── ArgumentTypes.class
+│   │               ├── datafixer
+│   │               │   └── fix
+│   │               │       └── StructuresToConfiguredStructuresFix.class
+│   │               ├── entity
+│   │               │   ├── Entity.class
+│   │               │   ├── LivingEntity.class
+│   │               │   ├── ai
+│   │               │   │   └── pathing
+│   │               │   │       └── LandPathNodeMaker.class
+│   │               │   ├── attribute
+│   │               │   │   └── DefaultAttributeRegistry.class
+│   │               │   ├── passive
+│   │               │   │   └── VillagerEntity.class
+│   │               │   └── player
+│   │               │       └── PlayerEntity.class
+│   │               ├── fluid
+│   │               │   └── Fluid.class
+│   │               ├── inventory
+│   │               │   └── SimpleInventory.class
+│   │               ├── item
+│   │               │   ├── ArmorItem.class
+│   │               │   ├── AxeItem.class
+│   │               │   ├── BucketItem.class
+│   │               │   ├── HoeItem.class
+│   │               │   ├── HoneycombItem.class
+│   │               │   ├── Item.class
+│   │               │   ├── ItemGroup.class
+│   │               │   ├── ItemGroups$1ItemGroupPosition$0fdb8d398e124217bf6550f65d9528ea.class
+│   │               │   ├── ItemGroups.class
+│   │               │   ├── ItemStack.class
+│   │               │   ├── MiningToolItem.class
+│   │               │   ├── ShearsItem.class
+│   │               │   ├── ShovelItem.class
+│   │               │   └── SwordItem.class
+│   │               ├── loot
+│   │               │   ├── LootManager.class
+│   │               │   ├── LootPool.class
+│   │               │   ├── LootTable$Builder.class
+│   │               │   └── LootTable.class
+│   │               ├── network
+│   │               │   ├── ClientConnection.class
+│   │               │   └── packet
+│   │               │       └── c2s
+│   │               │           ├── login
+│   │               │           │   └── LoginQueryResponseC2SPacket.class
+│   │               │           └── play
+│   │               │               └── CustomPayloadC2SPacket.class
+│   │               ├── recipe
+│   │               │   ├── Ingredient.class
+│   │               │   ├── Recipe.class
+│   │               │   ├── RecipeManager.class
+│   │               │   └── ShapelessRecipe.class
+│   │               ├── registry
+│   │               │   ├── DynamicRegistryManager$ImmutableImpl.class
+│   │               │   ├── Registries.class
+│   │               │   ├── RegistryCodecs.class
+│   │               │   ├── RegistryLoader.class
+│   │               │   ├── SerializableRegistries.class
+│   │               │   ├── SimpleRegistry.class
+│   │               │   └── tag
+│   │               │       └── TagManagerLoader.class
+│   │               ├── resource
+│   │               │   ├── JsonDataLoader.class
+│   │               │   ├── LifecycledResourceManagerImpl.class
+│   │               │   ├── NamespaceResourceManager.class
+│   │               │   ├── ReloadableResourceManagerImpl.class
+│   │               │   ├── Resource.class
+│   │               │   ├── ResourcePackManager.class
+│   │               │   ├── ResourcePackProfile.class
+│   │               │   ├── SimpleResourceReload.class
+│   │               │   ├── SinglePreparationResourceReloader.class
+│   │               │   └── VanillaResourcePackProvider.class
+│   │               ├── screen
+│   │               │   └── NamedScreenHandlerFactory.class
+│   │               ├── server
+│   │               │   ├── DataPackContents.class
+│   │               │   ├── MinecraftServer.class
+│   │               │   ├── PlayerManager.class
+│   │               │   ├── SaveLoading.class
+│   │               │   ├── ServerAdvancementLoader.class
+│   │               │   ├── command
+│   │               │   │   ├── CommandManager.class
+│   │               │   │   ├── GameRuleCommand$1.class
+│   │               │   │   ├── GameRuleCommand.class
+│   │               │   │   └── HelpCommand.class
+│   │               │   ├── function
+│   │               │   │   └── FunctionLoader.class
+│   │               │   ├── network
+│   │               │   │   ├── EntityTrackerEntry.class
+│   │               │   │   ├── ServerLoginNetworkHandler.class
+│   │               │   │   ├── ServerPlayNetworkHandler.class
+│   │               │   │   ├── ServerPlayerEntity.class
+│   │               │   │   └── ServerPlayerInteractionManager.class
+│   │               │   └── world
+│   │               │       ├── ServerWorld$ServerEntityHandler.class
+│   │               │       ├── ServerWorld.class
+│   │               │       ├── ThreadedAnvilChunkStorage$EntityTracker.class
+│   │               │       └── ThreadedAnvilChunkStorage.class
+│   │               ├── structure
+│   │               │   └── StructureTemplateManager.class
+│   │               ├── util
+│   │               │   ├── SystemDetails.class
+│   │               │   └── collection
+│   │               │       └── IdList.class
+│   │               └── world
+│   │                   ├── ChunkSerializer.class
+│   │                   ├── GameRules$BooleanRule.class
+│   │                   ├── GameRules$IntRule.class
+│   │                   ├── GameRules$Key.class
+│   │                   ├── GameRules.class
+│   │                   ├── World.class
+│   │                   ├── WorldView.class
+│   │                   ├── biome
+│   │                   │   └── source
+│   │                   │       ├── BiomeSource.class
+│   │                   │       ├── MultiNoiseBiomeSource.class
+│   │                   │       ├── MultiNoiseBiomeSourceParameterList$Preset$1.class
+│   │                   │       ├── TheEndBiomeSource.class
+│   │                   │       └── util
+│   │                   │           └── MultiNoiseUtil$MultiNoiseSampler.class
+│   │                   ├── chunk
+│   │                   │   └── WorldChunk.class
+│   │                   ├── gen
+│   │                   │   ├── chunk
+│   │                   │   │   ├── ChunkNoiseSampler.class
+│   │                   │   │   └── DebugChunkGenerator.class
+│   │                   │   └── noise
+│   │                   │       └── NoiseConfig.class
+│   │                   └── level
+│   │                       └── storage
+│   │                           └── LevelStorage$Session.class
+│   ├── config
+│   │   ├── fabric
+│   │   │   └── indigo-renderer.properties
+│   │   ├── sequencer_keys.json
+│   │   ├── sequencer_presets.json
+│   │   ├── sequencer_ui.json
+│   │   └── sequencermod
+│   │       └── presets.json
+│   ├── crash-reports
+│   │   ├── crash-2025-08-13_16.04.32-client.txt
+│   │   ├── crash-2025-08-13_16.08.17-client.txt
+│   │   ├── crash-2025-08-13_16.14.33-client.txt
+│   │   ├── crash-2025-08-14_11.18.42-server.txt
+│   │   ├── crash-2025-08-14_11.22.00-server.txt
+│   │   ├── crash-2025-08-14_16.15.35-server.txt
+│   │   ├── crash-2025-08-19_15.19.07-client.txt
+│   │   ├── crash-2025-08-23_14.10.12-client.txt
+│   │   ├── crash-2025-08-23_14.24.51-client.txt
+│   │   ├── crash-2025-08-23_14.38.52-client.txt
+│   │   ├── crash-2025-08-23_14.43.27-client.txt
+│   │   ├── crash-2025-08-23_15.26.36-client.txt
+│   │   └── crash-2025-08-23_23.55.16-client.txt
+│   ├── data
+│   │   └── fabricDefaultResourcePacks.dat
+│   ├── fabricloader.log
+│   ├── logs
+│   │   ├── 2025-08-04-1.log.gz
+│   │   ├── 2025-08-04-2.log.gz
+│   │   ├── 2025-08-04-3.log.gz
+│   │   ├── 2025-08-13-1.log.gz
+│   │   ├── 2025-08-13-2.log.gz
+│   │   ├── 2025-08-13-3.log.gz
+│   │   ├── 2025-08-13-4.log.gz
+│   │   ├── 2025-08-13-5.log.gz
+│   │   ├── 2025-08-14-1.log.gz
+│   │   ├── 2025-08-14-2.log.gz
+│   │   ├── 2025-08-14-3.log.gz
+│   │   ├── 2025-08-14-4.log.gz
+│   │   ├── 2025-08-14-5.log.gz
+│   │   ├── 2025-08-14-6.log.gz
+│   │   ├── 2025-08-15-1.log.gz
+│   │   ├── 2025-08-15-2.log.gz
+│   │   ├── 2025-08-15-3.log.gz
+│   │   ├── 2025-08-15-4.log.gz
+│   │   ├── 2025-08-15-5.log.gz
+│   │   ├── 2025-08-15-6.log.gz
+│   │   ├── 2025-08-16-1.log.gz
+│   │   ├── 2025-08-16-2.log.gz
+│   │   ├── 2025-08-16-3.log.gz
+│   │   ├── 2025-08-16-4.log.gz
+│   │   ├── 2025-08-16-5.log.gz
+│   │   ├── 2025-08-16-6.log.gz
+│   │   ├── 2025-08-17-1.log.gz
+│   │   ├── 2025-08-17-2.log.gz
+│   │   ├── 2025-08-17-3.log.gz
+│   │   ├── 2025-08-17-4.log.gz
+│   │   ├── 2025-08-17-5.log.gz
+│   │   ├── 2025-08-17-6.log.gz
+│   │   ├── 2025-08-19-1.log.gz
+│   │   ├── 2025-08-19-2.log.gz
+│   │   ├── 2025-08-19-3.log.gz
+│   │   ├── 2025-08-19-4.log.gz
+│   │   ├── 2025-08-19-5.log.gz
+│   │   ├── 2025-08-19-6.log.gz
+│   │   ├── 2025-08-19-7.log.gz
+│   │   ├── 2025-08-20-1.log.gz
+│   │   ├── 2025-08-20-2.log.gz
+│   │   ├── 2025-08-21-1.log.gz
+│   │   ├── 2025-08-21-2.log.gz
+│   │   ├── 2025-08-21-3.log.gz
+│   │   ├── 2025-08-21-4.log.gz
+│   │   ├── 2025-08-22-1.log.gz
+│   │   ├── 2025-08-22-2.log.gz
+│   │   ├── 2025-08-22-3.log.gz
+│   │   ├── 2025-08-23-1.log.gz
+│   │   ├── 2025-08-23-2.log.gz
+│   │   ├── 2025-08-23-3.log.gz
+│   │   ├── 2025-08-23-4.log.gz
+│   │   ├── 2025-08-23-5.log.gz
+│   │   ├── 2025-08-23-6.log.gz
+│   │   ├── 2025-08-23-7.log.gz
+│   │   ├── debug-1.log.gz
+│   │   ├── debug-2.log.gz
+│   │   ├── debug-3.log.gz
+│   │   ├── debug-4.log.gz
+│   │   ├── debug-5.log.gz
+│   │   ├── debug.log
+│   │   ├── latest.log
+│   │   └── telemetry
+│   ├── mods
+│   ├── options.txt
+│   ├── resourcepacks
+│   ├── resources
+│   ├── saves
+│   │   ├── New World
+│   │   │   ├── DIM-1
+│   │   │   │   └── data
+│   │   │   ├── DIM1
+│   │   │   │   └── data
+│   │   │   ├── data
+│   │   │   ├── datapacks
+│   │   │   ├── entities
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── icon.png
+│   │   │   ├── level.dat
+│   │   │   ├── level.dat_old
+│   │   │   ├── playerdata
+│   │   │   ├── poi
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── region
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   └── session.lock
+│   │   ├── New World (1)
+│   │   │   ├── DIM-1
+│   │   │   │   └── data
+│   │   │   ├── DIM1
+│   │   │   │   └── data
+│   │   │   ├── data
+│   │   │   ├── datapacks
+│   │   │   ├── entities
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── icon.png
+│   │   │   ├── level.dat
+│   │   │   ├── playerdata
+│   │   │   ├── poi
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── region
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   └── session.lock
+│   │   ├── New World (10)
+│   │   │   ├── DIM-1
+│   │   │   │   └── data
+│   │   │   │       └── raids.dat
+│   │   │   ├── DIM1
+│   │   │   │   └── data
+│   │   │   │       └── raids_end.dat
+│   │   │   ├── advancements
+│   │   │   │   └── 469ed5b0-d521-3c7e-a5b2-0fa0ad8523cf.json
+│   │   │   ├── data
+│   │   │   │   ├── raids.dat
+│   │   │   │   └── random_sequences.dat
+│   │   │   ├── datapacks
+│   │   │   ├── entities
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── icon.png
+│   │   │   ├── level.dat
+│   │   │   ├── level.dat_old
+│   │   │   ├── playerdata
+│   │   │   │   ├── 469ed5b0-d521-3c7e-a5b2-0fa0ad8523cf.dat
+│   │   │   │   └── 469ed5b0-d521-3c7e-a5b2-0fa0ad8523cf.dat_old
+│   │   │   ├── poi
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── region
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── session.lock
+│   │   │   └── stats
+│   │   │       └── 469ed5b0-d521-3c7e-a5b2-0fa0ad8523cf.json
+│   │   ├── New World (11)
+│   │   │   ├── DIM-1
+│   │   │   │   └── data
+│   │   │   │       └── raids.dat
+│   │   │   ├── DIM1
+│   │   │   │   └── data
+│   │   │   │       └── raids_end.dat
+│   │   │   ├── advancements
+│   │   │   │   └── cb3fd6c5-1d0c-334b-a8d4-85d2c85eb576.json
+│   │   │   ├── data
+│   │   │   │   ├── raids.dat
+│   │   │   │   └── random_sequences.dat
+│   │   │   ├── datapacks
+│   │   │   ├── entities
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── icon.png
+│   │   │   ├── level.dat
+│   │   │   ├── level.dat_old
+│   │   │   ├── playerdata
+│   │   │   │   └── cb3fd6c5-1d0c-334b-a8d4-85d2c85eb576.dat
+│   │   │   ├── poi
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── region
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── session.lock
+│   │   │   └── stats
+│   │   │       └── cb3fd6c5-1d0c-334b-a8d4-85d2c85eb576.json
+│   │   ├── New World (12)
+│   │   │   ├── DIM-1
+│   │   │   │   └── data
+│   │   │   │       └── raids.dat
+│   │   │   ├── DIM1
+│   │   │   │   └── data
+│   │   │   │       └── raids_end.dat
+│   │   │   ├── advancements
+│   │   │   │   └── c645540e-52c6-36d2-bbbe-373fe1591946.json
+│   │   │   ├── data
+│   │   │   │   └── raids.dat
+│   │   │   ├── datapacks
+│   │   │   ├── entities
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── icon.png
+│   │   │   ├── level.dat
+│   │   │   ├── level.dat_old
+│   │   │   ├── playerdata
+│   │   │   │   ├── c645540e-52c6-36d2-bbbe-373fe1591946.dat
+│   │   │   │   └── c645540e-52c6-36d2-bbbe-373fe1591946.dat_old
+│   │   │   ├── poi
+│   │   │   │   └── r.-1.-1.mca
+│   │   │   ├── region
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── session.lock
+│   │   │   └── stats
+│   │   │       └── c645540e-52c6-36d2-bbbe-373fe1591946.json
+│   │   ├── New World (13)
+│   │   │   ├── DIM-1
+│   │   │   │   └── data
+│   │   │   │       └── raids.dat
+│   │   │   ├── DIM1
+│   │   │   │   └── data
+│   │   │   │       └── raids_end.dat
+│   │   │   ├── advancements
+│   │   │   │   └── b91f0a72-af04-3f0f-855e-a1f30159432b.json
+│   │   │   ├── data
+│   │   │   │   ├── raids.dat
+│   │   │   │   └── random_sequences.dat
+│   │   │   ├── datapacks
+│   │   │   ├── entities
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── icon.png
+│   │   │   ├── level.dat
+│   │   │   ├── level.dat_old
+│   │   │   ├── playerdata
+│   │   │   │   ├── b91f0a72-af04-3f0f-855e-a1f30159432b.dat
+│   │   │   │   └── b91f0a72-af04-3f0f-855e-a1f30159432b.dat_old
+│   │   │   ├── poi
+│   │   │   │   └── r.-1.-1.mca
+│   │   │   ├── region
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.-2.-1.mca
+│   │   │   │   ├── r.-2.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── session.lock
+│   │   │   └── stats
+│   │   │       └── b91f0a72-af04-3f0f-855e-a1f30159432b.json
+│   │   ├── New World (14)
+│   │   │   ├── DIM-1
+│   │   │   │   └── data
+│   │   │   │       └── raids.dat
+│   │   │   ├── DIM1
+│   │   │   │   └── data
+│   │   │   │       └── raids_end.dat
+│   │   │   ├── advancements
+│   │   │   │   └── 0ef61a2a-d91b-37b4-a10d-af67b917d543.json
+│   │   │   ├── data
+│   │   │   │   └── raids.dat
+│   │   │   ├── datapacks
+│   │   │   ├── entities
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── icon.png
+│   │   │   ├── level.dat
+│   │   │   ├── level.dat_old
+│   │   │   ├── playerdata
+│   │   │   │   ├── 0ef61a2a-d91b-37b4-a10d-af67b917d543.dat
+│   │   │   │   └── 0ef61a2a-d91b-37b4-a10d-af67b917d543.dat_old
+│   │   │   ├── poi
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── region
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── session.lock
+│   │   │   └── stats
+│   │   │       └── 0ef61a2a-d91b-37b4-a10d-af67b917d543.json
+│   │   ├── New World (15)
+│   │   │   ├── DIM-1
+│   │   │   │   └── data
+│   │   │   │       └── raids.dat
+│   │   │   ├── DIM1
+│   │   │   │   └── data
+│   │   │   │       └── raids_end.dat
+│   │   │   ├── advancements
+│   │   │   │   └── d752da32-446a-32a0-876c-33f203010ff8.json
+│   │   │   ├── data
+│   │   │   │   └── raids.dat
+│   │   │   ├── datapacks
+│   │   │   ├── entities
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── level.dat
+│   │   │   ├── level.dat_old
+│   │   │   ├── playerdata
+│   │   │   │   ├── d752da32-446a-32a0-876c-33f203010ff8.dat
+│   │   │   │   └── d752da32-446a-32a0-876c-33f203010ff8.dat_old
+│   │   │   ├── region
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.-1.1.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   ├── r.0.0.mca
+│   │   │   │   └── r.0.1.mca
+│   │   │   ├── session.lock
+│   │   │   └── stats
+│   │   │       └── d752da32-446a-32a0-876c-33f203010ff8.json
+│   │   ├── New World (16)
+│   │   │   ├── DIM-1
+│   │   │   │   └── data
+│   │   │   │       └── raids.dat
+│   │   │   ├── DIM1
+│   │   │   │   └── data
+│   │   │   │       └── raids_end.dat
+│   │   │   ├── advancements
+│   │   │   │   └── b7b382ee-0706-325d-ba6b-a28fc58baaf1.json
+│   │   │   ├── data
+│   │   │   │   ├── raids.dat
+│   │   │   │   └── random_sequences.dat
+│   │   │   ├── datapacks
+│   │   │   ├── entities
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── icon.png
+│   │   │   ├── level.dat
+│   │   │   ├── level.dat_old
+│   │   │   ├── playerdata
+│   │   │   │   ├── b7b382ee-0706-325d-ba6b-a28fc58baaf1.dat
+│   │   │   │   └── b7b382ee-0706-325d-ba6b-a28fc58baaf1.dat_old
+│   │   │   ├── poi
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── region
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── session.lock
+│   │   │   └── stats
+│   │   │       └── b7b382ee-0706-325d-ba6b-a28fc58baaf1.json
+│   │   ├── New World (17)
+│   │   │   ├── DIM-1
+│   │   │   │   └── data
+│   │   │   │       └── raids.dat
+│   │   │   ├── DIM1
+│   │   │   │   └── data
+│   │   │   │       └── raids_end.dat
+│   │   │   ├── advancements
+│   │   │   │   └── 9df70e84-3251-33fb-9047-d59112057246.json
+│   │   │   ├── data
+│   │   │   │   └── raids.dat
+│   │   │   ├── datapacks
+│   │   │   ├── entities
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── icon.png
+│   │   │   ├── level.dat
+│   │   │   ├── level.dat_old
+│   │   │   ├── playerdata
+│   │   │   │   ├── 9df70e84-3251-33fb-9047-d59112057246.dat
+│   │   │   │   └── 9df70e84-3251-33fb-9047-d59112057246.dat_old
+│   │   │   ├── region
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── session.lock
+│   │   │   └── stats
+│   │   │       └── 9df70e84-3251-33fb-9047-d59112057246.json
+│   │   ├── New World (18)
+│   │   │   ├── DIM-1
+│   │   │   │   └── data
+│   │   │   │       └── raids.dat
+│   │   │   ├── DIM1
+│   │   │   │   └── data
+│   │   │   │       └── raids_end.dat
+│   │   │   ├── advancements
+│   │   │   │   └── 24a251d3-c89c-39ba-8cae-1f7d4c0691c9.json
+│   │   │   ├── data
+│   │   │   │   ├── raids.dat
+│   │   │   │   └── random_sequences.dat
+│   │   │   ├── datapacks
+│   │   │   ├── entities
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── icon.png
+│   │   │   ├── level.dat
+│   │   │   ├── level.dat_old
+│   │   │   ├── playerdata
+│   │   │   │   ├── 24a251d3-c89c-39ba-8cae-1f7d4c0691c9.dat
+│   │   │   │   └── 24a251d3-c89c-39ba-8cae-1f7d4c0691c9.dat_old
+│   │   │   ├── poi
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── region
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── session.lock
+│   │   │   └── stats
+│   │   │       └── 24a251d3-c89c-39ba-8cae-1f7d4c0691c9.json
+│   │   ├── New World (19)
+│   │   │   ├── DIM-1
+│   │   │   │   └── data
+│   │   │   │       └── raids.dat
+│   │   │   ├── DIM1
+│   │   │   │   └── data
+│   │   │   │       └── raids_end.dat
+│   │   │   ├── advancements
+│   │   │   │   └── 8ae78072-72e2-3cd6-8b52-ce78919d5a75.json
+│   │   │   ├── data
+│   │   │   │   ├── raids.dat
+│   │   │   │   └── random_sequences.dat
+│   │   │   ├── datapacks
+│   │   │   ├── entities
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── icon.png
+│   │   │   ├── level.dat
+│   │   │   ├── level.dat_old
+│   │   │   ├── playerdata
+│   │   │   │   ├── 8ae78072-72e2-3cd6-8b52-ce78919d5a75.dat
+│   │   │   │   └── 8ae78072-72e2-3cd6-8b52-ce78919d5a75.dat_old
+│   │   │   ├── poi
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── region
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.-1.1.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   ├── r.0.0.mca
+│   │   │   │   └── r.0.1.mca
+│   │   │   ├── session.lock
+│   │   │   └── stats
+│   │   │       └── 8ae78072-72e2-3cd6-8b52-ce78919d5a75.json
+│   │   ├── New World (2)
+│   │   │   ├── DIM-1
+│   │   │   │   └── data
+│   │   │   │       └── raids.dat
+│   │   │   ├── DIM1
+│   │   │   │   └── data
+│   │   │   │       └── raids_end.dat
+│   │   │   ├── advancements
+│   │   │   │   └── 352a2219-a032-396a-9556-4b75f1d6ec41.json
+│   │   │   ├── data
+│   │   │   │   ├── raids.dat
+│   │   │   │   └── random_sequences.dat
+│   │   │   ├── datapacks
+│   │   │   ├── entities
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── icon.png
+│   │   │   ├── level.dat
+│   │   │   ├── level.dat_old
+│   │   │   ├── playerdata
+│   │   │   │   ├── 352a2219-a032-396a-9556-4b75f1d6ec41.dat
+│   │   │   │   └── 352a2219-a032-396a-9556-4b75f1d6ec41.dat_old
+│   │   │   ├── poi
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.0.mca
+│   │   │   │   └── r.0.1.mca
+│   │   │   ├── region
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.-1.1.mca
+│   │   │   │   ├── r.-2.-1.mca
+│   │   │   │   ├── r.-2.0.mca
+│   │   │   │   ├── r.-2.1.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   ├── r.0.0.mca
+│   │   │   │   └── r.0.1.mca
+│   │   │   ├── session.lock
+│   │   │   └── stats
+│   │   │       └── 352a2219-a032-396a-9556-4b75f1d6ec41.json
+│   │   ├── New World (20)
+│   │   │   ├── DIM-1
+│   │   │   │   └── data
+│   │   │   │       └── raids.dat
+│   │   │   ├── DIM1
+│   │   │   │   └── data
+│   │   │   │       └── raids_end.dat
+│   │   │   ├── advancements
+│   │   │   │   └── 13e3d50f-de22-3147-8516-e5bdfb7eb52c.json
+│   │   │   ├── data
+│   │   │   │   ├── raids.dat
+│   │   │   │   └── random_sequences.dat
+│   │   │   ├── datapacks
+│   │   │   ├── entities
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── icon.png
+│   │   │   ├── level.dat
+│   │   │   ├── level.dat_old
+│   │   │   ├── playerdata
+│   │   │   │   ├── 13e3d50f-de22-3147-8516-e5bdfb7eb52c.dat
+│   │   │   │   └── 13e3d50f-de22-3147-8516-e5bdfb7eb52c.dat_old
+│   │   │   ├── poi
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   └── r.-1.0.mca
+│   │   │   ├── region
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── session.lock
+│   │   │   └── stats
+│   │   │       └── 13e3d50f-de22-3147-8516-e5bdfb7eb52c.json
+│   │   ├── New World (21)
+│   │   │   ├── DIM-1
+│   │   │   │   └── data
+│   │   │   │       └── raids.dat
+│   │   │   ├── DIM1
+│   │   │   │   └── data
+│   │   │   │       └── raids_end.dat
+│   │   │   ├── advancements
+│   │   │   │   └── 25d814e7-4101-3c44-9bf7-65f7d6c6dd55.json
+│   │   │   ├── data
+│   │   │   │   ├── raids.dat
+│   │   │   │   └── random_sequences.dat
+│   │   │   ├── datapacks
+│   │   │   ├── entities
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── icon.png
+│   │   │   ├── level.dat
+│   │   │   ├── level.dat_old
+│   │   │   ├── playerdata
+│   │   │   │   ├── 25d814e7-4101-3c44-9bf7-65f7d6c6dd55.dat
+│   │   │   │   └── 25d814e7-4101-3c44-9bf7-65f7d6c6dd55.dat_old
+│   │   │   ├── poi
+│   │   │   │   └── r.-1.-1.mca
+│   │   │   ├── region
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.-2.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.-2.-1.mca
+│   │   │   │   ├── r.-2.-2.mca
+│   │   │   │   ├── r.-2.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   ├── r.0.-2.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── session.lock
+│   │   │   └── stats
+│   │   │       └── 25d814e7-4101-3c44-9bf7-65f7d6c6dd55.json
+│   │   ├── New World (22)
+│   │   │   ├── DIM-1
+│   │   │   │   └── data
+│   │   │   │       └── raids.dat
+│   │   │   ├── DIM1
+│   │   │   │   └── data
+│   │   │   │       └── raids_end.dat
+│   │   │   ├── advancements
+│   │   │   │   └── 56194db1-2459-3533-bada-8561030dd064.json
+│   │   │   ├── data
+│   │   │   │   ├── raids.dat
+│   │   │   │   └── random_sequences.dat
+│   │   │   ├── datapacks
+│   │   │   ├── entities
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── icon.png
+│   │   │   ├── level.dat
+│   │   │   ├── level.dat_old
+│   │   │   ├── playerdata
+│   │   │   │   ├── 56194db1-2459-3533-bada-8561030dd064.dat
+│   │   │   │   └── 56194db1-2459-3533-bada-8561030dd064.dat_old
+│   │   │   ├── poi
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── region
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── session.lock
+│   │   │   └── stats
+│   │   │       └── 56194db1-2459-3533-bada-8561030dd064.json
+│   │   ├── New World (23)
+│   │   │   ├── DIM-1
+│   │   │   │   └── data
+│   │   │   │       └── raids.dat
+│   │   │   ├── DIM1
+│   │   │   │   └── data
+│   │   │   │       └── raids_end.dat
+│   │   │   ├── advancements
+│   │   │   │   └── 28401ba7-dc22-34de-936c-d10dd3435a89.json
+│   │   │   ├── data
+│   │   │   │   ├── raids.dat
+│   │   │   │   └── random_sequences.dat
+│   │   │   ├── datapacks
+│   │   │   ├── entities
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── icon.png
+│   │   │   ├── level.dat
+│   │   │   ├── level.dat_old
+│   │   │   ├── playerdata
+│   │   │   │   ├── 28401ba7-dc22-34de-936c-d10dd3435a89.dat
+│   │   │   │   └── 28401ba7-dc22-34de-936c-d10dd3435a89.dat_old
+│   │   │   ├── poi
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.-2.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   ├── r.0.-2.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── region
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.-2.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   ├── r.0.-2.mca
+│   │   │   │   ├── r.0.0.mca
+│   │   │   │   ├── r.1.-1.mca
+│   │   │   │   ├── r.1.-2.mca
+│   │   │   │   └── r.1.0.mca
+│   │   │   ├── session.lock
+│   │   │   └── stats
+│   │   │       └── 28401ba7-dc22-34de-936c-d10dd3435a89.json
+│   │   ├── New World (24)
+│   │   │   ├── DIM-1
+│   │   │   │   └── data
+│   │   │   │       └── raids.dat
+│   │   │   ├── DIM1
+│   │   │   │   └── data
+│   │   │   │       └── raids_end.dat
+│   │   │   ├── advancements
+│   │   │   │   └── 83f9fb4e-5c3f-3b02-a19a-70f2fa258dfa.json
+│   │   │   ├── data
+│   │   │   │   ├── raids.dat
+│   │   │   │   └── random_sequences.dat
+│   │   │   ├── datapacks
+│   │   │   ├── entities
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── icon.png
+│   │   │   ├── level.dat
+│   │   │   ├── level.dat_old
+│   │   │   ├── playerdata
+│   │   │   │   ├── 83f9fb4e-5c3f-3b02-a19a-70f2fa258dfa.dat
+│   │   │   │   └── 83f9fb4e-5c3f-3b02-a19a-70f2fa258dfa.dat_old
+│   │   │   ├── poi
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── region
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── session.lock
+│   │   │   └── stats
+│   │   │       └── 83f9fb4e-5c3f-3b02-a19a-70f2fa258dfa.json
+│   │   ├── New World (25)
+│   │   │   ├── DIM-1
+│   │   │   │   └── data
+│   │   │   │       └── raids.dat
+│   │   │   ├── DIM1
+│   │   │   │   └── data
+│   │   │   │       └── raids_end.dat
+│   │   │   ├── advancements
+│   │   │   │   └── d1b650bf-5f9c-37d3-a469-4d66d1968f90.json
+│   │   │   ├── data
+│   │   │   │   ├── raids.dat
+│   │   │   │   └── random_sequences.dat
+│   │   │   ├── datapacks
+│   │   │   ├── entities
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── icon.png
+│   │   │   ├── level.dat
+│   │   │   ├── level.dat_old
+│   │   │   ├── playerdata
+│   │   │   │   ├── d1b650bf-5f9c-37d3-a469-4d66d1968f90.dat
+│   │   │   │   └── d1b650bf-5f9c-37d3-a469-4d66d1968f90.dat_old
+│   │   │   ├── region
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── session.lock
+│   │   │   └── stats
+│   │   │       └── d1b650bf-5f9c-37d3-a469-4d66d1968f90.json
+│   │   ├── New World (26)
+│   │   │   ├── DIM-1
+│   │   │   │   └── data
+│   │   │   │       └── raids.dat
+│   │   │   ├── DIM1
+│   │   │   │   └── data
+│   │   │   │       └── raids_end.dat
+│   │   │   ├── advancements
+│   │   │   │   └── 3db42575-2d30-381e-b767-ea78178345ae.json
+│   │   │   ├── data
+│   │   │   │   ├── raids.dat
+│   │   │   │   └── random_sequences.dat
+│   │   │   ├── datapacks
+│   │   │   ├── entities
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── icon.png
+│   │   │   ├── level.dat
+│   │   │   ├── level.dat_old
+│   │   │   ├── playerdata
+│   │   │   │   ├── 3db42575-2d30-381e-b767-ea78178345ae.dat
+│   │   │   │   └── 3db42575-2d30-381e-b767-ea78178345ae.dat_old
+│   │   │   ├── poi
+│   │   │   │   └── r.0.-1.mca
+│   │   │   ├── region
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── session.lock
+│   │   │   └── stats
+│   │   │       └── 3db42575-2d30-381e-b767-ea78178345ae.json
+│   │   ├── New World (27)
+│   │   │   ├── DIM-1
+│   │   │   │   └── data
+│   │   │   │       └── raids.dat
+│   │   │   ├── DIM1
+│   │   │   │   └── data
+│   │   │   │       └── raids_end.dat
+│   │   │   ├── advancements
+│   │   │   │   └── 9ba1d9fb-277b-3ec4-9552-50e8dd85d3d4.json
+│   │   │   ├── data
+│   │   │   │   ├── raids.dat
+│   │   │   │   └── random_sequences.dat
+│   │   │   ├── datapacks
+│   │   │   ├── entities
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── icon.png
+│   │   │   ├── level.dat
+│   │   │   ├── level.dat_old
+│   │   │   ├── playerdata
+│   │   │   │   ├── 9ba1d9fb-277b-3ec4-9552-50e8dd85d3d4.dat
+│   │   │   │   └── 9ba1d9fb-277b-3ec4-9552-50e8dd85d3d4.dat_old
+│   │   │   ├── region
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── session.lock
+│   │   │   └── stats
+│   │   │       └── 9ba1d9fb-277b-3ec4-9552-50e8dd85d3d4.json
+│   │   ├── New World (28)
+│   │   │   ├── DIM-1
+│   │   │   │   └── data
+│   │   │   │       └── raids.dat
+│   │   │   ├── DIM1
+│   │   │   │   └── data
+│   │   │   │       └── raids_end.dat
+│   │   │   ├── advancements
+│   │   │   │   └── dc4e436a-deac-3fcd-b3ce-7013be63ef4d.json
+│   │   │   ├── data
+│   │   │   │   ├── raids.dat
+│   │   │   │   └── random_sequences.dat
+│   │   │   ├── datapacks
+│   │   │   ├── entities
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── icon.png
+│   │   │   ├── level.dat
+│   │   │   ├── level.dat_old
+│   │   │   ├── playerdata
+│   │   │   │   ├── dc4e436a-deac-3fcd-b3ce-7013be63ef4d.dat
+│   │   │   │   └── dc4e436a-deac-3fcd-b3ce-7013be63ef4d.dat_old
+│   │   │   ├── region
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── session.lock
+│   │   │   └── stats
+│   │   │       └── dc4e436a-deac-3fcd-b3ce-7013be63ef4d.json
+│   │   ├── New World (29)
+│   │   │   ├── DIM-1
+│   │   │   │   └── data
+│   │   │   │       └── raids.dat
+│   │   │   ├── DIM1
+│   │   │   │   └── data
+│   │   │   │       └── raids_end.dat
+│   │   │   ├── advancements
+│   │   │   │   └── 183eef8c-2608-3c01-af67-e8b358459ccf.json
+│   │   │   ├── data
+│   │   │   │   └── raids.dat
+│   │   │   ├── datapacks
+│   │   │   ├── entities
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── icon.png
+│   │   │   ├── level.dat
+│   │   │   ├── level.dat_old
+│   │   │   ├── playerdata
+│   │   │   │   ├── 183eef8c-2608-3c01-af67-e8b358459ccf.dat
+│   │   │   │   └── 183eef8c-2608-3c01-af67-e8b358459ccf.dat_old
+│   │   │   ├── poi
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   └── r.0.-1.mca
+│   │   │   ├── region
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── session.lock
+│   │   │   └── stats
+│   │   │       └── 183eef8c-2608-3c01-af67-e8b358459ccf.json
+│   │   ├── New World (3)
+│   │   │   ├── DIM-1
+│   │   │   │   └── data
+│   │   │   │       └── raids.dat
+│   │   │   ├── DIM1
+│   │   │   │   └── data
+│   │   │   │       └── raids_end.dat
+│   │   │   ├── advancements
+│   │   │   │   └── 2a68c4a4-c1ba-3396-a626-ac7041e25da5.json
+│   │   │   ├── data
+│   │   │   │   ├── raids.dat
+│   │   │   │   └── random_sequences.dat
+│   │   │   ├── datapacks
+│   │   │   ├── entities
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── icon.png
+│   │   │   ├── level.dat
+│   │   │   ├── level.dat_old
+│   │   │   ├── playerdata
+│   │   │   │   ├── 2a68c4a4-c1ba-3396-a626-ac7041e25da5.dat
+│   │   │   │   └── 2a68c4a4-c1ba-3396-a626-ac7041e25da5.dat_old
+│   │   │   ├── poi
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── region
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── session.lock
+│   │   │   └── stats
+│   │   │       └── 2a68c4a4-c1ba-3396-a626-ac7041e25da5.json
+│   │   ├── New World (30)
+│   │   │   ├── DIM-1
+│   │   │   │   └── data
+│   │   │   │       └── raids.dat
+│   │   │   ├── DIM1
+│   │   │   │   └── data
+│   │   │   │       └── raids_end.dat
+│   │   │   ├── advancements
+│   │   │   │   └── 1455153c-1276-3617-8489-c22f3316fb17.json
+│   │   │   ├── data
+│   │   │   │   ├── raids.dat
+│   │   │   │   └── random_sequences.dat
+│   │   │   ├── datapacks
+│   │   │   ├── entities
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── icon.png
+│   │   │   ├── level.dat
+│   │   │   ├── level.dat_old
+│   │   │   ├── playerdata
+│   │   │   │   ├── 1455153c-1276-3617-8489-c22f3316fb17.dat
+│   │   │   │   └── 1455153c-1276-3617-8489-c22f3316fb17.dat_old
+│   │   │   ├── poi
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── region
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── session.lock
+│   │   │   └── stats
+│   │   │       └── 1455153c-1276-3617-8489-c22f3316fb17.json
+│   │   ├── New World (31)
+│   │   │   ├── DIM-1
+│   │   │   │   └── data
+│   │   │   │       └── raids.dat
+│   │   │   ├── DIM1
+│   │   │   │   └── data
+│   │   │   │       └── raids_end.dat
+│   │   │   ├── advancements
+│   │   │   │   └── 2659329e-1c65-3850-9659-d27fc655aa3c.json
+│   │   │   ├── data
+│   │   │   │   ├── raids.dat
+│   │   │   │   └── random_sequences.dat
+│   │   │   ├── datapacks
+│   │   │   ├── entities
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── icon.png
+│   │   │   ├── level.dat
+│   │   │   ├── level.dat_old
+│   │   │   ├── playerdata
+│   │   │   │   ├── 2659329e-1c65-3850-9659-d27fc655aa3c.dat
+│   │   │   │   └── 2659329e-1c65-3850-9659-d27fc655aa3c.dat_old
+│   │   │   ├── poi
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── region
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── session.lock
+│   │   │   └── stats
+│   │   │       └── 2659329e-1c65-3850-9659-d27fc655aa3c.json
+│   │   ├── New World (32)
+│   │   │   ├── DIM-1
+│   │   │   │   └── data
+│   │   │   │       └── raids.dat
+│   │   │   ├── DIM1
+│   │   │   │   └── data
+│   │   │   │       └── raids_end.dat
+│   │   │   ├── advancements
+│   │   │   │   └── 4941828d-27d9-3ea5-a0e2-8e881702c195.json
+│   │   │   ├── data
+│   │   │   │   ├── raids.dat
+│   │   │   │   └── random_sequences.dat
+│   │   │   ├── datapacks
+│   │   │   ├── entities
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.-2.-1.mca
+│   │   │   │   ├── r.-2.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── icon.png
+│   │   │   ├── level.dat
+│   │   │   ├── level.dat_old
+│   │   │   ├── playerdata
+│   │   │   │   ├── 4941828d-27d9-3ea5-a0e2-8e881702c195.dat
+│   │   │   │   └── 4941828d-27d9-3ea5-a0e2-8e881702c195.dat_old
+│   │   │   ├── poi
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.-2.-1.mca
+│   │   │   │   ├── r.-2.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── region
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.-2.-1.mca
+│   │   │   │   ├── r.-2.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   ├── r.0.0.mca
+│   │   │   │   ├── r.1.-1.mca
+│   │   │   │   └── r.1.0.mca
+│   │   │   ├── session.lock
+│   │   │   └── stats
+│   │   │       └── 4941828d-27d9-3ea5-a0e2-8e881702c195.json
+│   │   ├── New World (33)
+│   │   │   ├── DIM-1
+│   │   │   │   └── data
+│   │   │   │       └── raids.dat
+│   │   │   ├── DIM1
+│   │   │   │   └── data
+│   │   │   │       └── raids_end.dat
+│   │   │   ├── advancements
+│   │   │   │   └── 6e05ecd8-b367-3929-8021-d89bbb1d2225.json
+│   │   │   ├── data
+│   │   │   │   ├── raids.dat
+│   │   │   │   └── random_sequences.dat
+│   │   │   ├── datapacks
+│   │   │   ├── entities
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── icon.png
+│   │   │   ├── level.dat
+│   │   │   ├── level.dat_old
+│   │   │   ├── playerdata
+│   │   │   │   ├── 6e05ecd8-b367-3929-8021-d89bbb1d2225.dat
+│   │   │   │   └── 6e05ecd8-b367-3929-8021-d89bbb1d2225.dat_old
+│   │   │   ├── region
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── session.lock
+│   │   │   └── stats
+│   │   │       └── 6e05ecd8-b367-3929-8021-d89bbb1d2225.json
+│   │   ├── New World (34)
+│   │   │   ├── DIM-1
+│   │   │   │   └── data
+│   │   │   │       └── raids.dat
+│   │   │   ├── DIM1
+│   │   │   │   └── data
+│   │   │   │       └── raids_end.dat
+│   │   │   ├── advancements
+│   │   │   │   └── 41dc22e0-3e7d-3bce-88c0-a274eb3e3859.json
+│   │   │   ├── data
+│   │   │   │   ├── raids.dat
+│   │   │   │   └── random_sequences.dat
+│   │   │   ├── datapacks
+│   │   │   ├── entities
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── icon.png
+│   │   │   ├── level.dat
+│   │   │   ├── level.dat_old
+│   │   │   ├── playerdata
+│   │   │   │   ├── 41dc22e0-3e7d-3bce-88c0-a274eb3e3859.dat
+│   │   │   │   └── 41dc22e0-3e7d-3bce-88c0-a274eb3e3859.dat_old
+│   │   │   ├── poi
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── region
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── session.lock
+│   │   │   └── stats
+│   │   │       └── 41dc22e0-3e7d-3bce-88c0-a274eb3e3859.json
+│   │   ├── New World (35)
+│   │   │   ├── DIM-1
+│   │   │   │   └── data
+│   │   │   │       └── raids.dat
+│   │   │   ├── DIM1
+│   │   │   │   └── data
+│   │   │   │       └── raids_end.dat
+│   │   │   ├── advancements
+│   │   │   │   └── e7c5c79a-91ee-3db1-afe8-a6ff4d4f15fa.json
+│   │   │   ├── data
+│   │   │   │   ├── raids.dat
+│   │   │   │   └── random_sequences.dat
+│   │   │   ├── datapacks
+│   │   │   ├── entities
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── icon.png
+│   │   │   ├── level.dat
+│   │   │   ├── level.dat_old
+│   │   │   ├── playerdata
+│   │   │   │   ├── e7c5c79a-91ee-3db1-afe8-a6ff4d4f15fa.dat
+│   │   │   │   └── e7c5c79a-91ee-3db1-afe8-a6ff4d4f15fa.dat_old
+│   │   │   ├── region
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── session.lock
+│   │   │   └── stats
+│   │   │       └── e7c5c79a-91ee-3db1-afe8-a6ff4d4f15fa.json
+│   │   ├── New World (36)
+│   │   │   ├── DIM-1
+│   │   │   │   └── data
+│   │   │   │       └── raids.dat
+│   │   │   ├── DIM1
+│   │   │   │   └── data
+│   │   │   │       └── raids_end.dat
+│   │   │   ├── advancements
+│   │   │   │   └── 3e863622-2d77-3b8e-b124-c7923d3d13f8.json
+│   │   │   ├── data
+│   │   │   │   ├── raids.dat
+│   │   │   │   └── random_sequences.dat
+│   │   │   ├── datapacks
+│   │   │   ├── entities
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── icon.png
+│   │   │   ├── level.dat
+│   │   │   ├── level.dat_old
+│   │   │   ├── playerdata
+│   │   │   │   ├── 3e863622-2d77-3b8e-b124-c7923d3d13f8.dat
+│   │   │   │   └── 3e863622-2d77-3b8e-b124-c7923d3d13f8.dat_old
+│   │   │   ├── poi
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── region
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── session.lock
+│   │   │   └── stats
+│   │   │       └── 3e863622-2d77-3b8e-b124-c7923d3d13f8.json
+│   │   ├── New World (37)
+│   │   │   ├── DIM-1
+│   │   │   │   └── data
+│   │   │   │       └── raids.dat
+│   │   │   ├── DIM1
+│   │   │   │   └── data
+│   │   │   │       └── raids_end.dat
+│   │   │   ├── advancements
+│   │   │   │   └── 6ab97267-d569-3e8b-a487-d3c860281e7e.json
+│   │   │   ├── data
+│   │   │   │   ├── raids.dat
+│   │   │   │   └── random_sequences.dat
+│   │   │   ├── datapacks
+│   │   │   ├── entities
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── icon.png
+│   │   │   ├── level.dat
+│   │   │   ├── level.dat_old
+│   │   │   ├── playerdata
+│   │   │   │   ├── 6ab97267-d569-3e8b-a487-d3c860281e7e.dat
+│   │   │   │   └── 6ab97267-d569-3e8b-a487-d3c860281e7e.dat_old
+│   │   │   ├── poi
+│   │   │   │   └── r.0.-1.mca
+│   │   │   ├── region
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── session.lock
+│   │   │   └── stats
+│   │   │       └── 6ab97267-d569-3e8b-a487-d3c860281e7e.json
+│   │   ├── New World (38)
+│   │   │   ├── DIM-1
+│   │   │   │   └── data
+│   │   │   │       └── raids.dat
+│   │   │   ├── DIM1
+│   │   │   │   └── data
+│   │   │   │       └── raids_end.dat
+│   │   │   ├── advancements
+│   │   │   │   └── 25b11e49-a7c5-3d9c-8271-d4f68f211051.json
+│   │   │   ├── data
+│   │   │   │   ├── raids.dat
+│   │   │   │   └── random_sequences.dat
+│   │   │   ├── datapacks
+│   │   │   ├── entities
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── icon.png
+│   │   │   ├── level.dat
+│   │   │   ├── level.dat_old
+│   │   │   ├── playerdata
+│   │   │   │   ├── 25b11e49-a7c5-3d9c-8271-d4f68f211051.dat
+│   │   │   │   └── 25b11e49-a7c5-3d9c-8271-d4f68f211051.dat_old
+│   │   │   ├── poi
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── region
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.-1.1.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   ├── r.0.0.mca
+│   │   │   │   ├── r.0.1.mca
+│   │   │   │   ├── r.1.-1.mca
+│   │   │   │   ├── r.1.0.mca
+│   │   │   │   └── r.1.1.mca
+│   │   │   ├── session.lock
+│   │   │   └── stats
+│   │   │       └── 25b11e49-a7c5-3d9c-8271-d4f68f211051.json
+│   │   ├── New World (39)
+│   │   │   ├── DIM-1
+│   │   │   │   └── data
+│   │   │   │       └── raids.dat
+│   │   │   ├── DIM1
+│   │   │   │   └── data
+│   │   │   │       └── raids_end.dat
+│   │   │   ├── advancements
+│   │   │   │   └── 01986ee6-ca3c-3b64-bdcd-02039da5963f.json
+│   │   │   ├── data
+│   │   │   │   ├── raids.dat
+│   │   │   │   └── random_sequences.dat
+│   │   │   ├── datapacks
+│   │   │   ├── entities
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── icon.png
+│   │   │   ├── level.dat
+│   │   │   ├── level.dat_old
+│   │   │   ├── playerdata
+│   │   │   │   ├── 01986ee6-ca3c-3b64-bdcd-02039da5963f.dat
+│   │   │   │   └── 01986ee6-ca3c-3b64-bdcd-02039da5963f.dat_old
+│   │   │   ├── region
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.-2.-1.mca
+│   │   │   │   ├── r.-2.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── session.lock
+│   │   │   └── stats
+│   │   │       └── 01986ee6-ca3c-3b64-bdcd-02039da5963f.json
+│   │   ├── New World (4)
+│   │   │   ├── DIM-1
+│   │   │   │   └── data
+│   │   │   │       └── raids.dat
+│   │   │   ├── DIM1
+│   │   │   │   └── data
+│   │   │   │       └── raids_end.dat
+│   │   │   ├── advancements
+│   │   │   │   ├── 181bbcbe-77b5-3b29-b98c-87ba0992cbd8.json
+│   │   │   │   └── 2a17739c-8096-3f15-9cf7-abffa922ad8e.json
+│   │   │   ├── data
+│   │   │   │   ├── raids.dat
+│   │   │   │   └── random_sequences.dat
+│   │   │   ├── datapacks
+│   │   │   ├── entities
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── icon.png
+│   │   │   ├── level.dat
+│   │   │   ├── level.dat_old
+│   │   │   ├── playerdata
+│   │   │   │   ├── 181bbcbe-77b5-3b29-b98c-87ba0992cbd8.dat
+│   │   │   │   ├── 181bbcbe-77b5-3b29-b98c-87ba0992cbd8.dat_old
+│   │   │   │   ├── 2a17739c-8096-3f15-9cf7-abffa922ad8e.dat
+│   │   │   │   └── 2a17739c-8096-3f15-9cf7-abffa922ad8e.dat_old
+│   │   │   ├── poi
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── region
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── session.lock
+│   │   │   └── stats
+│   │   │       ├── 181bbcbe-77b5-3b29-b98c-87ba0992cbd8.json
+│   │   │       └── 2a17739c-8096-3f15-9cf7-abffa922ad8e.json
+│   │   ├── New World (40)
+│   │   │   ├── DIM-1
+│   │   │   │   └── data
+│   │   │   │       └── raids.dat
+│   │   │   ├── DIM1
+│   │   │   │   └── data
+│   │   │   │       └── raids_end.dat
+│   │   │   ├── advancements
+│   │   │   │   └── af1e0784-3719-3271-9d4b-734c7d03d2c7.json
+│   │   │   ├── data
+│   │   │   │   └── raids.dat
+│   │   │   ├── datapacks
+│   │   │   ├── entities
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── icon.png
+│   │   │   ├── level.dat
+│   │   │   ├── level.dat_old
+│   │   │   ├── playerdata
+│   │   │   │   └── af1e0784-3719-3271-9d4b-734c7d03d2c7.dat
+│   │   │   ├── poi
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── region
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── session.lock
+│   │   │   └── stats
+│   │   │       └── af1e0784-3719-3271-9d4b-734c7d03d2c7.json
+│   │   ├── New World (41)
+│   │   │   ├── DIM-1
+│   │   │   │   └── data
+│   │   │   │       └── raids.dat
+│   │   │   ├── DIM1
+│   │   │   │   └── data
+│   │   │   │       └── raids_end.dat
+│   │   │   ├── advancements
+│   │   │   │   └── 9bfc7d2e-b7d2-36ba-8889-dc94b2f1b428.json
+│   │   │   ├── data
+│   │   │   │   ├── raids.dat
+│   │   │   │   └── random_sequences.dat
+│   │   │   ├── datapacks
+│   │   │   ├── entities
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── icon.png
+│   │   │   ├── level.dat
+│   │   │   ├── level.dat_old
+│   │   │   ├── playerdata
+│   │   │   │   ├── 9bfc7d2e-b7d2-36ba-8889-dc94b2f1b428.dat
+│   │   │   │   └── 9bfc7d2e-b7d2-36ba-8889-dc94b2f1b428.dat_old
+│   │   │   ├── poi
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   └── r.0.-1.mca
+│   │   │   ├── region
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.-2.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   ├── r.0.-2.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── session.lock
+│   │   │   └── stats
+│   │   │       └── 9bfc7d2e-b7d2-36ba-8889-dc94b2f1b428.json
+│   │   ├── New World (42)
+│   │   │   ├── DIM-1
+│   │   │   │   └── data
+│   │   │   │       └── raids.dat
+│   │   │   ├── DIM1
+│   │   │   │   └── data
+│   │   │   │       └── raids_end.dat
+│   │   │   ├── advancements
+│   │   │   │   └── 68cf6d02-03bc-3f3b-ab98-76a8ec749597.json
+│   │   │   ├── data
+│   │   │   │   ├── raids.dat
+│   │   │   │   └── random_sequences.dat
+│   │   │   ├── datapacks
+│   │   │   ├── entities
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── icon.png
+│   │   │   ├── level.dat
+│   │   │   ├── level.dat_old
+│   │   │   ├── playerdata
+│   │   │   │   ├── 68cf6d02-03bc-3f3b-ab98-76a8ec749597.dat
+│   │   │   │   └── 68cf6d02-03bc-3f3b-ab98-76a8ec749597.dat_old
+│   │   │   ├── region
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── session.lock
+│   │   │   └── stats
+│   │   │       └── 68cf6d02-03bc-3f3b-ab98-76a8ec749597.json
+│   │   ├── New World (43)
+│   │   │   ├── DIM-1
+│   │   │   │   └── data
+│   │   │   │       └── raids.dat
+│   │   │   ├── DIM1
+│   │   │   │   └── data
+│   │   │   │       └── raids_end.dat
+│   │   │   ├── advancements
+│   │   │   │   └── 6a350d2f-62d7-3aa3-951b-7fe208d8b2cb.json
+│   │   │   ├── data
+│   │   │   │   ├── raids.dat
+│   │   │   │   └── random_sequences.dat
+│   │   │   ├── datapacks
+│   │   │   ├── entities
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── icon.png
+│   │   │   ├── level.dat
+│   │   │   ├── level.dat_old
+│   │   │   ├── playerdata
+│   │   │   │   ├── 6a350d2f-62d7-3aa3-951b-7fe208d8b2cb.dat
+│   │   │   │   └── 6a350d2f-62d7-3aa3-951b-7fe208d8b2cb.dat_old
+│   │   │   ├── poi
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── region
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── session.lock
+│   │   │   └── stats
+│   │   │       └── 6a350d2f-62d7-3aa3-951b-7fe208d8b2cb.json
+│   │   ├── New World (44)
+│   │   │   ├── DIM-1
+│   │   │   │   └── data
+│   │   │   │       └── raids.dat
+│   │   │   ├── DIM1
+│   │   │   │   └── data
+│   │   │   │       └── raids_end.dat
+│   │   │   ├── advancements
+│   │   │   │   └── cb3fd6c5-1d0c-334b-a8d4-85d2c85eb576.json
+│   │   │   ├── data
+│   │   │   │   ├── raids.dat
+│   │   │   │   └── random_sequences.dat
+│   │   │   ├── datapacks
+│   │   │   ├── entities
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── icon.png
+│   │   │   ├── level.dat
+│   │   │   ├── level.dat_old
+│   │   │   ├── playerdata
+│   │   │   │   ├── cb3fd6c5-1d0c-334b-a8d4-85d2c85eb576.dat
+│   │   │   │   └── cb3fd6c5-1d0c-334b-a8d4-85d2c85eb576.dat_old
+│   │   │   ├── poi
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── region
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── session.lock
+│   │   │   └── stats
+│   │   │       └── cb3fd6c5-1d0c-334b-a8d4-85d2c85eb576.json
+│   │   ├── New World (45)
+│   │   │   ├── DIM-1
+│   │   │   │   └── data
+│   │   │   │       └── raids.dat
+│   │   │   ├── DIM1
+│   │   │   │   └── data
+│   │   │   │       └── raids_end.dat
+│   │   │   ├── advancements
+│   │   │   │   └── 07621e04-f7a0-3030-986e-2083b375ff85.json
+│   │   │   ├── data
+│   │   │   │   ├── raids.dat
+│   │   │   │   └── random_sequences.dat
+│   │   │   ├── datapacks
+│   │   │   ├── entities
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── icon.png
+│   │   │   ├── level.dat
+│   │   │   ├── level.dat_old
+│   │   │   ├── playerdata
+│   │   │   │   ├── 07621e04-f7a0-3030-986e-2083b375ff85.dat
+│   │   │   │   └── 07621e04-f7a0-3030-986e-2083b375ff85.dat_old
+│   │   │   ├── poi
+│   │   │   │   └── r.0.-1.mca
+│   │   │   ├── region
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── session.lock
+│   │   │   └── stats
+│   │   │       └── 07621e04-f7a0-3030-986e-2083b375ff85.json
+│   │   ├── New World (46)
+│   │   │   ├── DIM-1
+│   │   │   │   └── data
+│   │   │   │       └── raids.dat
+│   │   │   ├── DIM1
+│   │   │   │   └── data
+│   │   │   │       └── raids_end.dat
+│   │   │   ├── advancements
+│   │   │   │   └── 77058a27-9ed9-3577-ba3a-f426b243548e.json
+│   │   │   ├── data
+│   │   │   │   ├── raids.dat
+│   │   │   │   └── random_sequences.dat
+│   │   │   ├── datapacks
+│   │   │   ├── entities
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── icon.png
+│   │   │   ├── level.dat
+│   │   │   ├── level.dat_old
+│   │   │   ├── playerdata
+│   │   │   │   ├── 77058a27-9ed9-3577-ba3a-f426b243548e.dat
+│   │   │   │   └── 77058a27-9ed9-3577-ba3a-f426b243548e.dat_old
+│   │   │   ├── poi
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.-2.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   ├── r.0.-2.mca
+│   │   │   │   ├── r.0.0.mca
+│   │   │   │   ├── r.1.-1.mca
+│   │   │   │   └── r.1.0.mca
+│   │   │   ├── region
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.-2.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.-2.-1.mca
+│   │   │   │   ├── r.-2.-2.mca
+│   │   │   │   ├── r.-2.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   ├── r.0.-2.mca
+│   │   │   │   ├── r.0.0.mca
+│   │   │   │   ├── r.1.-1.mca
+│   │   │   │   ├── r.1.-2.mca
+│   │   │   │   └── r.1.0.mca
+│   │   │   ├── session.lock
+│   │   │   └── stats
+│   │   │       └── 77058a27-9ed9-3577-ba3a-f426b243548e.json
+│   │   ├── New World (47)
+│   │   │   ├── DIM-1
+│   │   │   │   └── data
+│   │   │   │       └── raids.dat
+│   │   │   ├── DIM1
+│   │   │   │   └── data
+│   │   │   │       └── raids_end.dat
+│   │   │   ├── advancements
+│   │   │   │   └── d978d670-4b07-3a90-bfb6-b4e7c70fe7fc.json
+│   │   │   ├── data
+│   │   │   │   ├── raids.dat
+│   │   │   │   └── random_sequences.dat
+│   │   │   ├── datapacks
+│   │   │   ├── entities
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.-2.-1.mca
+│   │   │   │   ├── r.-2.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── icon.png
+│   │   │   ├── level.dat
+│   │   │   ├── level.dat_old
+│   │   │   ├── playerdata
+│   │   │   │   ├── d978d670-4b07-3a90-bfb6-b4e7c70fe7fc.dat
+│   │   │   │   └── d978d670-4b07-3a90-bfb6-b4e7c70fe7fc.dat_old
+│   │   │   ├── poi
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.-1.1.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   ├── r.0.0.mca
+│   │   │   │   └── r.0.1.mca
+│   │   │   ├── region
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.-1.1.mca
+│   │   │   │   ├── r.-2.-1.mca
+│   │   │   │   ├── r.-2.0.mca
+│   │   │   │   ├── r.-2.1.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   ├── r.0.0.mca
+│   │   │   │   └── r.0.1.mca
+│   │   │   ├── session.lock
+│   │   │   └── stats
+│   │   │       └── d978d670-4b07-3a90-bfb6-b4e7c70fe7fc.json
+│   │   ├── New World (48)
+│   │   │   ├── DIM-1
+│   │   │   │   └── data
+│   │   │   │       └── raids.dat
+│   │   │   ├── DIM1
+│   │   │   │   └── data
+│   │   │   │       └── raids_end.dat
+│   │   │   ├── advancements
+│   │   │   │   └── 2107fded-a4bd-35bb-abc7-dae190b9909f.json
+│   │   │   ├── data
+│   │   │   │   ├── raids.dat
+│   │   │   │   └── random_sequences.dat
+│   │   │   ├── datapacks
+│   │   │   ├── entities
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.-2.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   ├── r.0.-2.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── icon.png
+│   │   │   ├── level.dat
+│   │   │   ├── level.dat_old
+│   │   │   ├── playerdata
+│   │   │   │   ├── 2107fded-a4bd-35bb-abc7-dae190b9909f.dat
+│   │   │   │   └── 2107fded-a4bd-35bb-abc7-dae190b9909f.dat_old
+│   │   │   ├── poi
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.-2.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   ├── r.0.-2.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── region
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.-2.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   ├── r.0.-2.mca
+│   │   │   │   ├── r.0.0.mca
+│   │   │   │   ├── r.1.-1.mca
+│   │   │   │   ├── r.1.-2.mca
+│   │   │   │   └── r.1.0.mca
+│   │   │   ├── session.lock
+│   │   │   └── stats
+│   │   │       └── 2107fded-a4bd-35bb-abc7-dae190b9909f.json
+│   │   ├── New World (49)
+│   │   │   ├── DIM-1
+│   │   │   │   └── data
+│   │   │   │       └── raids.dat
+│   │   │   ├── DIM1
+│   │   │   │   └── data
+│   │   │   │       └── raids_end.dat
+│   │   │   ├── advancements
+│   │   │   │   └── 2814925e-9add-35ba-8fa3-433e445fe43d.json
+│   │   │   ├── data
+│   │   │   │   ├── raids.dat
+│   │   │   │   └── random_sequences.dat
+│   │   │   ├── datapacks
+│   │   │   ├── entities
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── icon.png
+│   │   │   ├── level.dat
+│   │   │   ├── level.dat_old
+│   │   │   ├── playerdata
+│   │   │   │   ├── 2814925e-9add-35ba-8fa3-433e445fe43d.dat
+│   │   │   │   └── 2814925e-9add-35ba-8fa3-433e445fe43d.dat_old
+│   │   │   ├── region
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── session.lock
+│   │   │   └── stats
+│   │   │       └── 2814925e-9add-35ba-8fa3-433e445fe43d.json
+│   │   ├── New World (5)
+│   │   │   ├── DIM-1
+│   │   │   │   └── data
+│   │   │   │       └── raids.dat
+│   │   │   ├── DIM1
+│   │   │   │   └── data
+│   │   │   │       └── raids_end.dat
+│   │   │   ├── advancements
+│   │   │   │   └── 3d66a28d-6934-3ed5-8300-c1ada16fe77b.json
+│   │   │   ├── data
+│   │   │   │   └── raids.dat
+│   │   │   ├── datapacks
+│   │   │   ├── entities
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── icon.png
+│   │   │   ├── level.dat
+│   │   │   ├── level.dat_old
+│   │   │   ├── playerdata
+│   │   │   │   ├── 3d66a28d-6934-3ed5-8300-c1ada16fe77b.dat
+│   │   │   │   └── 3d66a28d-6934-3ed5-8300-c1ada16fe77b.dat_old
+│   │   │   ├── region
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.-2.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   ├── r.0.-2.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── session.lock
+│   │   │   └── stats
+│   │   │       └── 3d66a28d-6934-3ed5-8300-c1ada16fe77b.json
+│   │   ├── New World (50)
+│   │   │   ├── DIM-1
+│   │   │   │   └── data
+│   │   │   │       └── raids.dat
+│   │   │   ├── DIM1
+│   │   │   │   └── data
+│   │   │   │       └── raids_end.dat
+│   │   │   ├── advancements
+│   │   │   │   └── d0f5fb0c-30f8-3708-84d1-e619aef4d8f4.json
+│   │   │   ├── data
+│   │   │   │   ├── raids.dat
+│   │   │   │   └── random_sequences.dat
+│   │   │   ├── datapacks
+│   │   │   ├── entities
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── icon.png
+│   │   │   ├── level.dat
+│   │   │   ├── level.dat_old
+│   │   │   ├── playerdata
+│   │   │   │   ├── d0f5fb0c-30f8-3708-84d1-e619aef4d8f4.dat
+│   │   │   │   └── d0f5fb0c-30f8-3708-84d1-e619aef4d8f4.dat_old
+│   │   │   ├── poi
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── region
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── session.lock
+│   │   │   └── stats
+│   │   │       └── d0f5fb0c-30f8-3708-84d1-e619aef4d8f4.json
+│   │   ├── New World (51)
+│   │   │   ├── DIM-1
+│   │   │   │   └── data
+│   │   │   │       └── raids.dat
+│   │   │   ├── DIM1
+│   │   │   │   └── data
+│   │   │   │       └── raids_end.dat
+│   │   │   ├── advancements
+│   │   │   │   └── 2854591c-b60f-3cde-b807-30391bb3ef3d.json
+│   │   │   ├── data
+│   │   │   │   ├── raids.dat
+│   │   │   │   └── random_sequences.dat
+│   │   │   ├── datapacks
+│   │   │   ├── entities
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── icon.png
+│   │   │   ├── level.dat
+│   │   │   ├── level.dat_old
+│   │   │   ├── playerdata
+│   │   │   │   ├── 2854591c-b60f-3cde-b807-30391bb3ef3d.dat
+│   │   │   │   └── 2854591c-b60f-3cde-b807-30391bb3ef3d.dat_old
+│   │   │   ├── poi
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   ├── r.0.0.mca
+│   │   │   │   └── r.1.-1.mca
+│   │   │   ├── region
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.-1.1.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   ├── r.0.0.mca
+│   │   │   │   ├── r.0.1.mca
+│   │   │   │   ├── r.1.-1.mca
+│   │   │   │   ├── r.1.0.mca
+│   │   │   │   └── r.1.1.mca
+│   │   │   ├── session.lock
+│   │   │   └── stats
+│   │   │       └── 2854591c-b60f-3cde-b807-30391bb3ef3d.json
+│   │   ├── New World (52)
+│   │   │   ├── DIM-1
+│   │   │   │   └── data
+│   │   │   │       └── raids.dat
+│   │   │   ├── DIM1
+│   │   │   │   └── data
+│   │   │   │       └── raids_end.dat
+│   │   │   ├── advancements
+│   │   │   │   └── df8174ec-bca9-3a1b-ba60-043f16a73d79.json
+│   │   │   ├── data
+│   │   │   │   ├── raids.dat
+│   │   │   │   └── random_sequences.dat
+│   │   │   ├── datapacks
+│   │   │   ├── entities
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── icon.png
+│   │   │   ├── level.dat
+│   │   │   ├── level.dat_old
+│   │   │   ├── playerdata
+│   │   │   │   ├── df8174ec-bca9-3a1b-ba60-043f16a73d79.dat
+│   │   │   │   └── df8174ec-bca9-3a1b-ba60-043f16a73d79.dat_old
+│   │   │   ├── poi
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── region
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── session.lock
+│   │   │   └── stats
+│   │   │       └── df8174ec-bca9-3a1b-ba60-043f16a73d79.json
+│   │   ├── New World (53)
+│   │   │   ├── DIM-1
+│   │   │   │   └── data
+│   │   │   │       └── raids.dat
+│   │   │   ├── DIM1
+│   │   │   │   └── data
+│   │   │   │       └── raids_end.dat
+│   │   │   ├── advancements
+│   │   │   │   └── b0121b71-1aec-310d-8ee8-525ebe3fec09.json
+│   │   │   ├── data
+│   │   │   │   ├── raids.dat
+│   │   │   │   └── random_sequences.dat
+│   │   │   ├── datapacks
+│   │   │   ├── entities
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── icon.png
+│   │   │   ├── level.dat
+│   │   │   ├── level.dat_old
+│   │   │   ├── playerdata
+│   │   │   │   ├── b0121b71-1aec-310d-8ee8-525ebe3fec09.dat
+│   │   │   │   └── b0121b71-1aec-310d-8ee8-525ebe3fec09.dat_old
+│   │   │   ├── poi
+│   │   │   │   └── r.0.-1.mca
+│   │   │   ├── region
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── session.lock
+│   │   │   └── stats
+│   │   │       └── b0121b71-1aec-310d-8ee8-525ebe3fec09.json
+│   │   ├── New World (54)
+│   │   │   ├── DIM-1
+│   │   │   │   └── data
+│   │   │   │       └── raids.dat
+│   │   │   ├── DIM1
+│   │   │   │   └── data
+│   │   │   │       └── raids_end.dat
+│   │   │   ├── advancements
+│   │   │   │   └── e8e93d28-80c3-338d-b964-977ebd1f012f.json
+│   │   │   ├── data
+│   │   │   │   ├── raids.dat
+│   │   │   │   └── random_sequences.dat
+│   │   │   ├── datapacks
+│   │   │   ├── entities
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── icon.png
+│   │   │   ├── level.dat
+│   │   │   ├── level.dat_old
+│   │   │   ├── playerdata
+│   │   │   │   ├── e8e93d28-80c3-338d-b964-977ebd1f012f.dat
+│   │   │   │   └── e8e93d28-80c3-338d-b964-977ebd1f012f.dat_old
+│   │   │   ├── poi
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── region
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── session.lock
+│   │   │   └── stats
+│   │   │       └── e8e93d28-80c3-338d-b964-977ebd1f012f.json
+│   │   ├── New World (55)
+│   │   │   ├── DIM-1
+│   │   │   │   └── data
+│   │   │   │       └── raids.dat
+│   │   │   ├── DIM1
+│   │   │   │   └── data
+│   │   │   │       └── raids_end.dat
+│   │   │   ├── advancements
+│   │   │   │   └── c6ee12ed-7678-319d-87c9-a5de81832a4f.json
+│   │   │   ├── data
+│   │   │   │   ├── raids.dat
+│   │   │   │   └── random_sequences.dat
+│   │   │   ├── datapacks
+│   │   │   ├── entities
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── icon.png
+│   │   │   ├── level.dat
+│   │   │   ├── level.dat_old
+│   │   │   ├── playerdata
+│   │   │   │   ├── c6ee12ed-7678-319d-87c9-a5de81832a4f.dat
+│   │   │   │   └── c6ee12ed-7678-319d-87c9-a5de81832a4f.dat_old
+│   │   │   ├── poi
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── region
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.-2.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   ├── r.0.-2.mca
+│   │   │   │   ├── r.0.0.mca
+│   │   │   │   ├── r.1.-1.mca
+│   │   │   │   ├── r.1.-2.mca
+│   │   │   │   └── r.1.0.mca
+│   │   │   ├── session.lock
+│   │   │   └── stats
+│   │   │       └── c6ee12ed-7678-319d-87c9-a5de81832a4f.json
+│   │   ├── New World (56)
+│   │   │   ├── DIM-1
+│   │   │   │   └── data
+│   │   │   │       └── raids.dat
+│   │   │   ├── DIM1
+│   │   │   │   └── data
+│   │   │   │       └── raids_end.dat
+│   │   │   ├── advancements
+│   │   │   │   └── c262fde9-3bcd-3326-9294-f86ce09da0bb.json
+│   │   │   ├── data
+│   │   │   │   ├── raids.dat
+│   │   │   │   └── random_sequences.dat
+│   │   │   ├── datapacks
+│   │   │   ├── entities
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── icon.png
+│   │   │   ├── level.dat
+│   │   │   ├── level.dat_old
+│   │   │   ├── playerdata
+│   │   │   │   ├── c262fde9-3bcd-3326-9294-f86ce09da0bb.dat
+│   │   │   │   └── c262fde9-3bcd-3326-9294-f86ce09da0bb.dat_old
+│   │   │   ├── poi
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── region
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── session.lock
+│   │   │   └── stats
+│   │   │       └── c262fde9-3bcd-3326-9294-f86ce09da0bb.json
+│   │   ├── New World (57)
+│   │   │   ├── DIM-1
+│   │   │   │   └── data
+│   │   │   │       └── raids.dat
+│   │   │   ├── DIM1
+│   │   │   │   └── data
+│   │   │   │       └── raids_end.dat
+│   │   │   ├── advancements
+│   │   │   │   └── af25fa27-7674-36f1-a716-e7719e15f87a.json
+│   │   │   ├── data
+│   │   │   │   ├── raids.dat
+│   │   │   │   └── random_sequences.dat
+│   │   │   ├── datapacks
+│   │   │   ├── entities
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── icon.png
+│   │   │   ├── level.dat
+│   │   │   ├── level.dat_old
+│   │   │   ├── playerdata
+│   │   │   │   ├── af25fa27-7674-36f1-a716-e7719e15f87a.dat
+│   │   │   │   └── af25fa27-7674-36f1-a716-e7719e15f87a.dat_old
+│   │   │   ├── poi
+│   │   │   │   └── r.0.-1.mca
+│   │   │   ├── region
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.-2.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   ├── r.0.-2.mca
+│   │   │   │   ├── r.0.0.mca
+│   │   │   │   ├── r.1.-1.mca
+│   │   │   │   ├── r.1.-2.mca
+│   │   │   │   └── r.1.0.mca
+│   │   │   ├── session.lock
+│   │   │   └── stats
+│   │   │       └── af25fa27-7674-36f1-a716-e7719e15f87a.json
+│   │   ├── New World (58)
+│   │   │   ├── DIM-1
+│   │   │   │   └── data
+│   │   │   │       └── raids.dat
+│   │   │   ├── DIM1
+│   │   │   │   └── data
+│   │   │   │       └── raids_end.dat
+│   │   │   ├── advancements
+│   │   │   │   └── 3e1fbeae-13f8-3fbb-9842-63bc739da918.json
+│   │   │   ├── data
+│   │   │   │   ├── raids.dat
+│   │   │   │   └── random_sequences.dat
+│   │   │   ├── datapacks
+│   │   │   ├── entities
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── icon.png
+│   │   │   ├── level.dat
+│   │   │   ├── level.dat_old
+│   │   │   ├── playerdata
+│   │   │   │   ├── 3e1fbeae-13f8-3fbb-9842-63bc739da918.dat
+│   │   │   │   └── 3e1fbeae-13f8-3fbb-9842-63bc739da918.dat_old
+│   │   │   ├── poi
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── region
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── session.lock
+│   │   │   └── stats
+│   │   │       └── 3e1fbeae-13f8-3fbb-9842-63bc739da918.json
+│   │   ├── New World (59)
+│   │   │   ├── DIM-1
+│   │   │   │   └── data
+│   │   │   │       └── raids.dat
+│   │   │   ├── DIM1
+│   │   │   │   └── data
+│   │   │   │       └── raids_end.dat
+│   │   │   ├── advancements
+│   │   │   │   └── 3f18158e-f2c1-3129-a134-25632e6b98da.json
+│   │   │   ├── data
+│   │   │   │   ├── raids.dat
+│   │   │   │   └── random_sequences.dat
+│   │   │   ├── datapacks
+│   │   │   ├── entities
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.-2.-1.mca
+│   │   │   │   └── r.-2.0.mca
+│   │   │   ├── icon.png
+│   │   │   ├── level.dat
+│   │   │   ├── level.dat_old
+│   │   │   ├── playerdata
+│   │   │   │   ├── 3f18158e-f2c1-3129-a134-25632e6b98da.dat
+│   │   │   │   └── 3f18158e-f2c1-3129-a134-25632e6b98da.dat_old
+│   │   │   ├── poi
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.-2.-1.mca
+│   │   │   │   ├── r.-2.0.mca
+│   │   │   │   └── r.0.-1.mca
+│   │   │   ├── region
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.-2.-1.mca
+│   │   │   │   ├── r.-2.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── session.lock
+│   │   │   └── stats
+│   │   │       └── 3f18158e-f2c1-3129-a134-25632e6b98da.json
+│   │   ├── New World (6)
+│   │   │   ├── DIM-1
+│   │   │   │   └── data
+│   │   │   │       └── raids.dat
+│   │   │   ├── DIM1
+│   │   │   │   └── data
+│   │   │   │       └── raids_end.dat
+│   │   │   ├── advancements
+│   │   │   │   └── abf9489f-335c-323d-bf8c-6e98800dc4a3.json
+│   │   │   ├── data
+│   │   │   │   └── raids.dat
+│   │   │   ├── datapacks
+│   │   │   ├── entities
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── icon.png
+│   │   │   ├── level.dat
+│   │   │   ├── level.dat_old
+│   │   │   ├── playerdata
+│   │   │   │   ├── abf9489f-335c-323d-bf8c-6e98800dc4a3.dat
+│   │   │   │   └── abf9489f-335c-323d-bf8c-6e98800dc4a3.dat_old
+│   │   │   ├── poi
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── region
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── session.lock
+│   │   │   └── stats
+│   │   │       └── abf9489f-335c-323d-bf8c-6e98800dc4a3.json
+│   │   ├── New World (60)
+│   │   │   ├── DIM-1
+│   │   │   │   └── data
+│   │   │   │       └── raids.dat
+│   │   │   ├── DIM1
+│   │   │   │   └── data
+│   │   │   │       └── raids_end.dat
+│   │   │   ├── advancements
+│   │   │   │   └── 69178f09-9f3d-374e-8ace-5645c6b599d6.json
+│   │   │   ├── data
+│   │   │   │   ├── raids.dat
+│   │   │   │   └── random_sequences.dat
+│   │   │   ├── datapacks
+│   │   │   ├── entities
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── icon.png
+│   │   │   ├── level.dat
+│   │   │   ├── level.dat_old
+│   │   │   ├── playerdata
+│   │   │   │   ├── 69178f09-9f3d-374e-8ace-5645c6b599d6.dat
+│   │   │   │   └── 69178f09-9f3d-374e-8ace-5645c6b599d6.dat_old
+│   │   │   ├── poi
+│   │   │   │   └── r.-1.-1.mca
+│   │   │   ├── region
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.-2.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   ├── r.0.-2.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── session.lock
+│   │   │   └── stats
+│   │   │       └── 69178f09-9f3d-374e-8ace-5645c6b599d6.json
+│   │   ├── New World (61)
+│   │   │   ├── DIM-1
+│   │   │   │   └── data
+│   │   │   │       └── raids.dat
+│   │   │   ├── DIM1
+│   │   │   │   └── data
+│   │   │   │       └── raids_end.dat
+│   │   │   ├── advancements
+│   │   │   │   └── a205b8da-efc6-37ad-8e1d-84c0239cdd21.json
+│   │   │   ├── data
+│   │   │   │   ├── raids.dat
+│   │   │   │   └── random_sequences.dat
+│   │   │   ├── datapacks
+│   │   │   ├── entities
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── icon.png
+│   │   │   ├── level.dat
+│   │   │   ├── level.dat_old
+│   │   │   ├── playerdata
+│   │   │   │   ├── a205b8da-efc6-37ad-8e1d-84c0239cdd21.dat
+│   │   │   │   └── a205b8da-efc6-37ad-8e1d-84c0239cdd21.dat_old
+│   │   │   ├── poi
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── region
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── session.lock
+│   │   │   └── stats
+│   │   │       └── a205b8da-efc6-37ad-8e1d-84c0239cdd21.json
+│   │   ├── New World (62)
+│   │   │   ├── DIM-1
+│   │   │   │   └── data
+│   │   │   │       └── raids.dat
+│   │   │   ├── DIM1
+│   │   │   │   └── data
+│   │   │   │       └── raids_end.dat
+│   │   │   ├── advancements
+│   │   │   │   └── 67e4079e-4cf5-3669-9343-c8d0c03a90f2.json
+│   │   │   ├── data
+│   │   │   │   ├── raids.dat
+│   │   │   │   └── random_sequences.dat
+│   │   │   ├── datapacks
+│   │   │   ├── entities
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.-2.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.-2.-1.mca
+│   │   │   │   ├── r.-2.-2.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── icon.png
+│   │   │   ├── level.dat
+│   │   │   ├── level.dat_old
+│   │   │   ├── playerdata
+│   │   │   │   ├── 67e4079e-4cf5-3669-9343-c8d0c03a90f2.dat
+│   │   │   │   └── 67e4079e-4cf5-3669-9343-c8d0c03a90f2.dat_old
+│   │   │   ├── poi
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.-2.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.-2.-1.mca
+│   │   │   │   ├── r.-2.-2.mca
+│   │   │   │   ├── r.-2.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   ├── r.0.-2.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── region
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.-2.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.-2.-1.mca
+│   │   │   │   ├── r.-2.-2.mca
+│   │   │   │   ├── r.-2.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   ├── r.0.-2.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── session.lock
+│   │   │   └── stats
+│   │   │       └── 67e4079e-4cf5-3669-9343-c8d0c03a90f2.json
+│   │   ├── New World (63)
+│   │   │   ├── DIM-1
+│   │   │   │   └── data
+│   │   │   │       └── raids.dat
+│   │   │   ├── DIM1
+│   │   │   │   └── data
+│   │   │   │       └── raids_end.dat
+│   │   │   ├── advancements
+│   │   │   │   └── 9d68ef8a-3024-3cdc-bc81-6fbd472f8ed9.json
+│   │   │   ├── data
+│   │   │   │   ├── raids.dat
+│   │   │   │   └── random_sequences.dat
+│   │   │   ├── datapacks
+│   │   │   ├── entities
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── icon.png
+│   │   │   ├── level.dat
+│   │   │   ├── level.dat_old
+│   │   │   ├── playerdata
+│   │   │   │   ├── 9d68ef8a-3024-3cdc-bc81-6fbd472f8ed9.dat
+│   │   │   │   └── 9d68ef8a-3024-3cdc-bc81-6fbd472f8ed9.dat_old
+│   │   │   ├── poi
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── region
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   ├── r.0.0.mca
+│   │   │   │   ├── r.1.-1.mca
+│   │   │   │   └── r.1.0.mca
+│   │   │   ├── session.lock
+│   │   │   └── stats
+│   │   │       └── 9d68ef8a-3024-3cdc-bc81-6fbd472f8ed9.json
+│   │   ├── New World (64)
+│   │   │   ├── DIM-1
+│   │   │   │   └── data
+│   │   │   │       └── raids.dat
+│   │   │   ├── DIM1
+│   │   │   │   └── data
+│   │   │   │       └── raids_end.dat
+│   │   │   ├── advancements
+│   │   │   │   └── 60d19c6d-8381-348f-9d23-cb28708609fc.json
+│   │   │   ├── data
+│   │   │   │   ├── raids.dat
+│   │   │   │   └── random_sequences.dat
+│   │   │   ├── datapacks
+│   │   │   ├── entities
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── icon.png
+│   │   │   ├── level.dat
+│   │   │   ├── level.dat_old
+│   │   │   ├── playerdata
+│   │   │   │   └── 60d19c6d-8381-348f-9d23-cb28708609fc.dat
+│   │   │   ├── poi
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── region
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── session.lock
+│   │   │   └── stats
+│   │   │       └── 60d19c6d-8381-348f-9d23-cb28708609fc.json
+│   │   ├── New World (65)
+│   │   │   ├── DIM-1
+│   │   │   │   └── data
+│   │   │   │       └── raids.dat
+│   │   │   ├── DIM1
+│   │   │   │   └── data
+│   │   │   │       └── raids_end.dat
+│   │   │   ├── advancements
+│   │   │   │   └── 6ef60f0d-ee89-3acd-9711-6e64aaf89fef.json
+│   │   │   ├── data
+│   │   │   │   ├── raids.dat
+│   │   │   │   └── random_sequences.dat
+│   │   │   ├── datapacks
+│   │   │   ├── entities
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── icon.png
+│   │   │   ├── level.dat
+│   │   │   ├── level.dat_old
+│   │   │   ├── playerdata
+│   │   │   │   ├── 6ef60f0d-ee89-3acd-9711-6e64aaf89fef.dat
+│   │   │   │   └── 6ef60f0d-ee89-3acd-9711-6e64aaf89fef.dat_old
+│   │   │   ├── region
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── session.lock
+│   │   │   └── stats
+│   │   │       └── 6ef60f0d-ee89-3acd-9711-6e64aaf89fef.json
+│   │   ├── New World (66)
+│   │   │   ├── DIM-1
+│   │   │   │   └── data
+│   │   │   │       └── raids.dat
+│   │   │   ├── DIM1
+│   │   │   │   └── data
+│   │   │   │       └── raids_end.dat
+│   │   │   ├── advancements
+│   │   │   │   └── 043cbf82-02a9-3180-968e-af73411af080.json
+│   │   │   ├── data
+│   │   │   │   └── raids.dat
+│   │   │   ├── datapacks
+│   │   │   ├── entities
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── icon.png
+│   │   │   ├── level.dat
+│   │   │   ├── level.dat_old
+│   │   │   ├── playerdata
+│   │   │   │   └── 043cbf82-02a9-3180-968e-af73411af080.dat
+│   │   │   ├── poi
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   └── r.-1.0.mca
+│   │   │   ├── region
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── session.lock
+│   │   │   └── stats
+│   │   │       └── 043cbf82-02a9-3180-968e-af73411af080.json
+│   │   ├── New World (67)
+│   │   │   ├── DIM-1
+│   │   │   │   └── data
+│   │   │   │       └── raids.dat
+│   │   │   ├── DIM1
+│   │   │   │   └── data
+│   │   │   │       └── raids_end.dat
+│   │   │   ├── advancements
+│   │   │   │   └── 2210beb6-4dc2-38a8-8f45-f0cb49bb6846.json
+│   │   │   ├── data
+│   │   │   │   ├── raids.dat
+│   │   │   │   └── random_sequences.dat
+│   │   │   ├── datapacks
+│   │   │   ├── entities
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── icon.png
+│   │   │   ├── level.dat
+│   │   │   ├── level.dat_old
+│   │   │   ├── playerdata
+│   │   │   │   ├── 2210beb6-4dc2-38a8-8f45-f0cb49bb6846.dat
+│   │   │   │   └── 2210beb6-4dc2-38a8-8f45-f0cb49bb6846.dat_old
+│   │   │   ├── poi
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── region
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.-1.1.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   ├── r.0.0.mca
+│   │   │   │   ├── r.0.1.mca
+│   │   │   │   ├── r.1.-1.mca
+│   │   │   │   ├── r.1.0.mca
+│   │   │   │   └── r.1.1.mca
+│   │   │   ├── session.lock
+│   │   │   └── stats
+│   │   │       └── 2210beb6-4dc2-38a8-8f45-f0cb49bb6846.json
+│   │   ├── New World (68)
+│   │   │   ├── DIM-1
+│   │   │   │   └── data
+│   │   │   │       └── raids.dat
+│   │   │   ├── DIM1
+│   │   │   │   └── data
+│   │   │   │       └── raids_end.dat
+│   │   │   ├── advancements
+│   │   │   │   └── dbef6173-b792-3041-821b-b11445f44ee8.json
+│   │   │   ├── data
+│   │   │   │   ├── raids.dat
+│   │   │   │   └── random_sequences.dat
+│   │   │   ├── datapacks
+│   │   │   ├── entities
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── icon.png
+│   │   │   ├── level.dat
+│   │   │   ├── level.dat_old
+│   │   │   ├── playerdata
+│   │   │   │   ├── dbef6173-b792-3041-821b-b11445f44ee8.dat
+│   │   │   │   └── dbef6173-b792-3041-821b-b11445f44ee8.dat_old
+│   │   │   ├── poi
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── region
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.-1.1.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   ├── r.0.0.mca
+│   │   │   │   └── r.0.1.mca
+│   │   │   ├── session.lock
+│   │   │   └── stats
+│   │   │       └── dbef6173-b792-3041-821b-b11445f44ee8.json
+│   │   ├── New World (69)
+│   │   │   ├── DIM-1
+│   │   │   │   └── data
+│   │   │   │       └── raids.dat
+│   │   │   ├── DIM1
+│   │   │   │   └── data
+│   │   │   │       └── raids_end.dat
+│   │   │   ├── advancements
+│   │   │   │   └── 90225661-4f3a-3382-86fa-e49a5f85b425.json
+│   │   │   ├── data
+│   │   │   │   ├── raids.dat
+│   │   │   │   └── random_sequences.dat
+│   │   │   ├── datapacks
+│   │   │   ├── entities
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── icon.png
+│   │   │   ├── level.dat
+│   │   │   ├── level.dat_old
+│   │   │   ├── playerdata
+│   │   │   │   ├── 90225661-4f3a-3382-86fa-e49a5f85b425.dat
+│   │   │   │   └── 90225661-4f3a-3382-86fa-e49a5f85b425.dat_old
+│   │   │   ├── poi
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── region
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── session.lock
+│   │   │   └── stats
+│   │   │       └── 90225661-4f3a-3382-86fa-e49a5f85b425.json
+│   │   ├── New World (7)
+│   │   │   ├── DIM-1
+│   │   │   │   └── data
+│   │   │   │       └── raids.dat
+│   │   │   ├── DIM1
+│   │   │   │   └── data
+│   │   │   │       └── raids_end.dat
+│   │   │   ├── advancements
+│   │   │   │   └── 0ef61a2a-d91b-37b4-a10d-af67b917d543.json
+│   │   │   ├── data
+│   │   │   │   ├── raids.dat
+│   │   │   │   └── random_sequences.dat
+│   │   │   ├── datapacks
+│   │   │   ├── entities
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── icon.png
+│   │   │   ├── level.dat
+│   │   │   ├── level.dat_old
+│   │   │   ├── playerdata
+│   │   │   │   ├── 0ef61a2a-d91b-37b4-a10d-af67b917d543.dat
+│   │   │   │   └── 0ef61a2a-d91b-37b4-a10d-af67b917d543.dat_old
+│   │   │   ├── poi
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── region
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── session.lock
+│   │   │   └── stats
+│   │   │       └── 0ef61a2a-d91b-37b4-a10d-af67b917d543.json
+│   │   ├── New World (70)
+│   │   │   ├── DIM-1
+│   │   │   │   └── data
+│   │   │   │       └── raids.dat
+│   │   │   ├── DIM1
+│   │   │   │   └── data
+│   │   │   │       └── raids_end.dat
+│   │   │   ├── advancements
+│   │   │   │   └── ab110892-c6b2-3de5-8fa5-f01e37cd4065.json
+│   │   │   ├── data
+│   │   │   │   ├── raids.dat
+│   │   │   │   └── random_sequences.dat
+│   │   │   ├── datapacks
+│   │   │   ├── entities
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── icon.png
+│   │   │   ├── level.dat
+│   │   │   ├── level.dat_old
+│   │   │   ├── playerdata
+│   │   │   │   ├── ab110892-c6b2-3de5-8fa5-f01e37cd4065.dat
+│   │   │   │   └── ab110892-c6b2-3de5-8fa5-f01e37cd4065.dat_old
+│   │   │   ├── region
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.-2.-1.mca
+│   │   │   │   ├── r.-2.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── session.lock
+│   │   │   └── stats
+│   │   │       └── ab110892-c6b2-3de5-8fa5-f01e37cd4065.json
+│   │   ├── New World (71)
+│   │   │   ├── DIM-1
+│   │   │   │   └── data
+│   │   │   │       └── raids.dat
+│   │   │   ├── DIM1
+│   │   │   │   └── data
+│   │   │   │       └── raids_end.dat
+│   │   │   ├── advancements
+│   │   │   │   └── 61902a9a-ee57-3dbe-9983-6580939e802a.json
+│   │   │   ├── data
+│   │   │   │   ├── raids.dat
+│   │   │   │   └── random_sequences.dat
+│   │   │   ├── datapacks
+│   │   │   ├── entities
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── icon.png
+│   │   │   ├── level.dat
+│   │   │   ├── level.dat_old
+│   │   │   ├── playerdata
+│   │   │   │   └── 61902a9a-ee57-3dbe-9983-6580939e802a.dat
+│   │   │   ├── poi
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── region
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   ├── r.0.0.mca
+│   │   │   │   ├── r.1.-1.mca
+│   │   │   │   └── r.1.0.mca
+│   │   │   ├── session.lock
+│   │   │   └── stats
+│   │   │       └── 61902a9a-ee57-3dbe-9983-6580939e802a.json
+│   │   ├── New World (72)
+│   │   │   ├── DIM-1
+│   │   │   │   └── data
+│   │   │   │       └── raids.dat
+│   │   │   ├── DIM1
+│   │   │   │   └── data
+│   │   │   │       └── raids_end.dat
+│   │   │   ├── advancements
+│   │   │   │   └── 99e80a89-582d-3fb3-8388-49270da696a6.json
+│   │   │   ├── data
+│   │   │   │   ├── raids.dat
+│   │   │   │   └── random_sequences.dat
+│   │   │   ├── datapacks
+│   │   │   ├── entities
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── icon.png
+│   │   │   ├── level.dat
+│   │   │   ├── level.dat_old
+│   │   │   ├── playerdata
+│   │   │   │   ├── 99e80a89-582d-3fb3-8388-49270da696a6.dat
+│   │   │   │   └── 99e80a89-582d-3fb3-8388-49270da696a6.dat_old
+│   │   │   ├── poi
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   └── r.0.-1.mca
+│   │   │   ├── region
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── session.lock
+│   │   │   └── stats
+│   │   │       └── 99e80a89-582d-3fb3-8388-49270da696a6.json
+│   │   ├── New World (73)
+│   │   │   ├── DIM-1
+│   │   │   │   └── data
+│   │   │   │       └── raids.dat
+│   │   │   ├── DIM1
+│   │   │   │   └── data
+│   │   │   │       └── raids_end.dat
+│   │   │   ├── advancements
+│   │   │   │   └── 2638860b-4718-3fd6-a709-60419a2cda4a.json
+│   │   │   ├── data
+│   │   │   │   ├── raids.dat
+│   │   │   │   └── random_sequences.dat
+│   │   │   ├── datapacks
+│   │   │   ├── entities
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── icon.png
+│   │   │   ├── level.dat
+│   │   │   ├── level.dat_old
+│   │   │   ├── playerdata
+│   │   │   │   └── 2638860b-4718-3fd6-a709-60419a2cda4a.dat
+│   │   │   ├── poi
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   └── r.0.-1.mca
+│   │   │   ├── region
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── session.lock
+│   │   │   └── stats
+│   │   │       └── 2638860b-4718-3fd6-a709-60419a2cda4a.json
+│   │   ├── New World (74)
+│   │   │   ├── DIM-1
+│   │   │   │   └── data
+│   │   │   │       └── raids.dat
+│   │   │   ├── DIM1
+│   │   │   │   └── data
+│   │   │   │       └── raids_end.dat
+│   │   │   ├── advancements
+│   │   │   │   └── 6772ffa7-3606-3001-96a1-ec7bc4fa58f6.json
+│   │   │   ├── data
+│   │   │   │   ├── raids.dat
+│   │   │   │   └── random_sequences.dat
+│   │   │   ├── datapacks
+│   │   │   ├── entities
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── icon.png
+│   │   │   ├── level.dat
+│   │   │   ├── level.dat_old
+│   │   │   ├── playerdata
+│   │   │   │   ├── 6772ffa7-3606-3001-96a1-ec7bc4fa58f6.dat
+│   │   │   │   └── 6772ffa7-3606-3001-96a1-ec7bc4fa58f6.dat_old
+│   │   │   ├── poi
+│   │   │   │   └── r.-1.-1.mca
+│   │   │   ├── region
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── session.lock
+│   │   │   └── stats
+│   │   │       └── 6772ffa7-3606-3001-96a1-ec7bc4fa58f6.json
+│   │   ├── New World (75)
+│   │   │   ├── DIM-1
+│   │   │   │   └── data
+│   │   │   │       └── raids.dat
+│   │   │   ├── DIM1
+│   │   │   │   └── data
+│   │   │   │       └── raids_end.dat
+│   │   │   ├── advancements
+│   │   │   │   └── 2659329e-1c65-3850-9659-d27fc655aa3c.json
+│   │   │   ├── data
+│   │   │   │   ├── raids.dat
+│   │   │   │   └── random_sequences.dat
+│   │   │   ├── datapacks
+│   │   │   ├── entities
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.-1.1.mca
+│   │   │   │   ├── r.-2.-1.mca
+│   │   │   │   ├── r.-2.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   ├── r.0.0.mca
+│   │   │   │   └── r.0.1.mca
+│   │   │   ├── icon.png
+│   │   │   ├── level.dat
+│   │   │   ├── level.dat_old
+│   │   │   ├── playerdata
+│   │   │   │   ├── 2659329e-1c65-3850-9659-d27fc655aa3c.dat
+│   │   │   │   └── 2659329e-1c65-3850-9659-d27fc655aa3c.dat_old
+│   │   │   ├── poi
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.-1.1.mca
+│   │   │   │   ├── r.-2.-1.mca
+│   │   │   │   ├── r.-2.0.mca
+│   │   │   │   ├── r.-2.1.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   ├── r.0.0.mca
+│   │   │   │   └── r.0.1.mca
+│   │   │   ├── region
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.-1.1.mca
+│   │   │   │   ├── r.-2.-1.mca
+│   │   │   │   ├── r.-2.0.mca
+│   │   │   │   ├── r.-2.1.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   ├── r.0.0.mca
+│   │   │   │   └── r.0.1.mca
+│   │   │   ├── session.lock
+│   │   │   └── stats
+│   │   │       └── 2659329e-1c65-3850-9659-d27fc655aa3c.json
+│   │   ├── New World (76)
+│   │   │   ├── DIM-1
+│   │   │   │   └── data
+│   │   │   │       └── raids.dat
+│   │   │   ├── DIM1
+│   │   │   │   └── data
+│   │   │   │       └── raids_end.dat
+│   │   │   ├── advancements
+│   │   │   │   └── 7a9eca9c-2306-3ccb-a260-5c2ec3a39f00.json
+│   │   │   ├── data
+│   │   │   │   ├── raids.dat
+│   │   │   │   └── random_sequences.dat
+│   │   │   ├── datapacks
+│   │   │   ├── entities
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── icon.png
+│   │   │   ├── level.dat
+│   │   │   ├── level.dat_old
+│   │   │   ├── playerdata
+│   │   │   │   ├── 7a9eca9c-2306-3ccb-a260-5c2ec3a39f00.dat
+│   │   │   │   └── 7a9eca9c-2306-3ccb-a260-5c2ec3a39f00.dat_old
+│   │   │   ├── poi
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── region
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── session.lock
+│   │   │   └── stats
+│   │   │       └── 7a9eca9c-2306-3ccb-a260-5c2ec3a39f00.json
+│   │   ├── New World (77)
+│   │   │   ├── DIM-1
+│   │   │   │   └── data
+│   │   │   │       └── raids.dat
+│   │   │   ├── DIM1
+│   │   │   │   └── data
+│   │   │   │       └── raids_end.dat
+│   │   │   ├── advancements
+│   │   │   │   └── 5d6f5056-9d82-3950-9ee4-6a4e4ed3cf33.json
+│   │   │   ├── data
+│   │   │   │   ├── raids.dat
+│   │   │   │   └── random_sequences.dat
+│   │   │   ├── datapacks
+│   │   │   ├── entities
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── icon.png
+│   │   │   ├── level.dat
+│   │   │   ├── level.dat_old
+│   │   │   ├── playerdata
+│   │   │   │   ├── 5d6f5056-9d82-3950-9ee4-6a4e4ed3cf33.dat
+│   │   │   │   └── 5d6f5056-9d82-3950-9ee4-6a4e4ed3cf33.dat_old
+│   │   │   ├── poi
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── region
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── session.lock
+│   │   │   └── stats
+│   │   │       └── 5d6f5056-9d82-3950-9ee4-6a4e4ed3cf33.json
+│   │   ├── New World (78)
+│   │   │   ├── DIM-1
+│   │   │   │   └── data
+│   │   │   │       └── raids.dat
+│   │   │   ├── DIM1
+│   │   │   │   └── data
+│   │   │   │       └── raids_end.dat
+│   │   │   ├── advancements
+│   │   │   │   └── 7fac0f4d-6ee9-33e9-a874-7b4a3cc238c6.json
+│   │   │   ├── data
+│   │   │   │   ├── raids.dat
+│   │   │   │   └── random_sequences.dat
+│   │   │   ├── datapacks
+│   │   │   ├── entities
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── icon.png
+│   │   │   ├── level.dat
+│   │   │   ├── level.dat_old
+│   │   │   ├── playerdata
+│   │   │   │   ├── 7fac0f4d-6ee9-33e9-a874-7b4a3cc238c6.dat
+│   │   │   │   └── 7fac0f4d-6ee9-33e9-a874-7b4a3cc238c6.dat_old
+│   │   │   ├── poi
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   ├── r.0.-2.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── region
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.-2.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.-2.-1.mca
+│   │   │   │   ├── r.-2.-2.mca
+│   │   │   │   ├── r.-2.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   ├── r.0.-2.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── session.lock
+│   │   │   └── stats
+│   │   │       └── 7fac0f4d-6ee9-33e9-a874-7b4a3cc238c6.json
+│   │   ├── New World (79)
+│   │   │   ├── DIM-1
+│   │   │   │   └── data
+│   │   │   │       └── raids.dat
+│   │   │   ├── DIM1
+│   │   │   │   └── data
+│   │   │   │       └── raids_end.dat
+│   │   │   ├── advancements
+│   │   │   │   └── 6634a609-43e8-3247-9054-c77a3a707d73.json
+│   │   │   ├── data
+│   │   │   │   ├── raids.dat
+│   │   │   │   └── random_sequences.dat
+│   │   │   ├── datapacks
+│   │   │   ├── entities
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── icon.png
+│   │   │   ├── level.dat
+│   │   │   ├── level.dat_old
+│   │   │   ├── playerdata
+│   │   │   │   └── 6634a609-43e8-3247-9054-c77a3a707d73.dat
+│   │   │   ├── poi
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   └── r.0.-1.mca
+│   │   │   ├── region
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── session.lock
+│   │   │   └── stats
+│   │   │       └── 6634a609-43e8-3247-9054-c77a3a707d73.json
+│   │   ├── New World (8)
+│   │   │   ├── DIM-1
+│   │   │   │   └── data
+│   │   │   │       └── raids.dat
+│   │   │   ├── DIM1
+│   │   │   │   └── data
+│   │   │   │       └── raids_end.dat
+│   │   │   ├── advancements
+│   │   │   │   └── 74c27658-bdbf-3735-92e3-d4cbb89f0350.json
+│   │   │   ├── data
+│   │   │   │   ├── raids.dat
+│   │   │   │   └── random_sequences.dat
+│   │   │   ├── datapacks
+│   │   │   ├── entities
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── icon.png
+│   │   │   ├── level.dat
+│   │   │   ├── level.dat_old
+│   │   │   ├── playerdata
+│   │   │   │   ├── 74c27658-bdbf-3735-92e3-d4cbb89f0350.dat
+│   │   │   │   └── 74c27658-bdbf-3735-92e3-d4cbb89f0350.dat_old
+│   │   │   ├── poi
+│   │   │   │   └── r.-1.-1.mca
+│   │   │   ├── region
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── session.lock
+│   │   │   └── stats
+│   │   │       └── 74c27658-bdbf-3735-92e3-d4cbb89f0350.json
+│   │   ├── New World (80)
+│   │   │   ├── DIM-1
+│   │   │   │   └── data
+│   │   │   │       └── raids.dat
+│   │   │   ├── DIM1
+│   │   │   │   └── data
+│   │   │   │       └── raids_end.dat
+│   │   │   ├── advancements
+│   │   │   │   └── 06087658-42ff-32b1-8890-bb9c27a66edd.json
+│   │   │   ├── data
+│   │   │   │   ├── raids.dat
+│   │   │   │   └── random_sequences.dat
+│   │   │   ├── datapacks
+│   │   │   ├── entities
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── icon.png
+│   │   │   ├── level.dat
+│   │   │   ├── level.dat_old
+│   │   │   ├── playerdata
+│   │   │   │   └── 06087658-42ff-32b1-8890-bb9c27a66edd.dat
+│   │   │   ├── poi
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   └── r.0.-1.mca
+│   │   │   ├── region
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.-2.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   ├── r.0.-2.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── session.lock
+│   │   │   └── stats
+│   │   │       └── 06087658-42ff-32b1-8890-bb9c27a66edd.json
+│   │   ├── New World (81)
+│   │   │   ├── DIM-1
+│   │   │   │   └── data
+│   │   │   │       └── raids.dat
+│   │   │   ├── DIM1
+│   │   │   │   └── data
+│   │   │   │       └── raids_end.dat
+│   │   │   ├── advancements
+│   │   │   │   └── 1393f182-8170-3d81-bbcc-663c68900b91.json
+│   │   │   ├── data
+│   │   │   │   └── raids.dat
+│   │   │   ├── datapacks
+│   │   │   ├── entities
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── icon.png
+│   │   │   ├── level.dat
+│   │   │   ├── level.dat_old
+│   │   │   ├── playerdata
+│   │   │   │   └── 1393f182-8170-3d81-bbcc-663c68900b91.dat
+│   │   │   ├── region
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.-2.-1.mca
+│   │   │   │   ├── r.-2.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── session.lock
+│   │   │   └── stats
+│   │   │       └── 1393f182-8170-3d81-bbcc-663c68900b91.json
+│   │   ├── New World (82)
+│   │   │   ├── DIM-1
+│   │   │   │   └── data
+│   │   │   │       └── raids.dat
+│   │   │   ├── DIM1
+│   │   │   │   └── data
+│   │   │   │       └── raids_end.dat
+│   │   │   ├── advancements
+│   │   │   │   └── b89d12f3-1740-34c6-919e-a2949a3e81fe.json
+│   │   │   ├── data
+│   │   │   │   ├── raids.dat
+│   │   │   │   └── random_sequences.dat
+│   │   │   ├── datapacks
+│   │   │   ├── entities
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── icon.png
+│   │   │   ├── level.dat
+│   │   │   ├── level.dat_old
+│   │   │   ├── playerdata
+│   │   │   │   └── b89d12f3-1740-34c6-919e-a2949a3e81fe.dat
+│   │   │   ├── poi
+│   │   │   │   └── r.0.-1.mca
+│   │   │   ├── region
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── session.lock
+│   │   │   └── stats
+│   │   │       └── b89d12f3-1740-34c6-919e-a2949a3e81fe.json
+│   │   ├── New World (83)
+│   │   │   ├── DIM-1
+│   │   │   │   └── data
+│   │   │   │       └── raids.dat
+│   │   │   ├── DIM1
+│   │   │   │   └── data
+│   │   │   │       └── raids_end.dat
+│   │   │   ├── advancements
+│   │   │   │   └── 74489f5c-5bce-3f80-9a7b-77c68ca90330.json
+│   │   │   ├── data
+│   │   │   │   ├── raids.dat
+│   │   │   │   └── random_sequences.dat
+│   │   │   ├── datapacks
+│   │   │   ├── entities
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── icon.png
+│   │   │   ├── level.dat
+│   │   │   ├── level.dat_old
+│   │   │   ├── playerdata
+│   │   │   │   └── 74489f5c-5bce-3f80-9a7b-77c68ca90330.dat
+│   │   │   ├── poi
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── region
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── session.lock
+│   │   │   └── stats
+│   │   │       └── 74489f5c-5bce-3f80-9a7b-77c68ca90330.json
+│   │   ├── New World (84)
+│   │   │   ├── DIM-1
+│   │   │   │   └── data
+│   │   │   │       └── raids.dat
+│   │   │   ├── DIM1
+│   │   │   │   └── data
+│   │   │   │       └── raids_end.dat
+│   │   │   ├── advancements
+│   │   │   │   ├── a349eb7d-8b74-32da-bb8d-6a1fb49c3d85.json
+│   │   │   │   └── fafe4ed7-8e8e-3030-a8e4-3ca9d4ada870.json
+│   │   │   ├── data
+│   │   │   │   ├── raids.dat
+│   │   │   │   └── random_sequences.dat
+│   │   │   ├── datapacks
+│   │   │   ├── entities
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── icon.png
+│   │   │   ├── level.dat
+│   │   │   ├── level.dat_old
+│   │   │   ├── playerdata
+│   │   │   │   ├── a349eb7d-8b74-32da-bb8d-6a1fb49c3d85.dat
+│   │   │   │   ├── a349eb7d-8b74-32da-bb8d-6a1fb49c3d85.dat_old
+│   │   │   │   └── fafe4ed7-8e8e-3030-a8e4-3ca9d4ada870.dat
+│   │   │   ├── poi
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── region
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── session.lock
+│   │   │   └── stats
+│   │   │       ├── a349eb7d-8b74-32da-bb8d-6a1fb49c3d85.json
+│   │   │       └── fafe4ed7-8e8e-3030-a8e4-3ca9d4ada870.json
+│   │   ├── New World (85)
+│   │   │   ├── DIM-1
+│   │   │   │   └── data
+│   │   │   │       └── raids.dat
+│   │   │   ├── DIM1
+│   │   │   │   └── data
+│   │   │   │       └── raids_end.dat
+│   │   │   ├── advancements
+│   │   │   │   └── 062aacfa-27f8-3a16-95b1-e980c0c72c9e.json
+│   │   │   ├── data
+│   │   │   │   ├── raids.dat
+│   │   │   │   └── random_sequences.dat
+│   │   │   ├── datapacks
+│   │   │   ├── entities
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── icon.png
+│   │   │   ├── level.dat
+│   │   │   ├── level.dat_old
+│   │   │   ├── playerdata
+│   │   │   │   └── 062aacfa-27f8-3a16-95b1-e980c0c72c9e.dat
+│   │   │   ├── poi
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── region
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── session.lock
+│   │   │   └── stats
+│   │   │       └── 062aacfa-27f8-3a16-95b1-e980c0c72c9e.json
+│   │   ├── New World (86)
+│   │   │   ├── DIM-1
+│   │   │   │   └── data
+│   │   │   │       └── raids.dat
+│   │   │   ├── DIM1
+│   │   │   │   └── data
+│   │   │   │       └── raids_end.dat
+│   │   │   ├── advancements
+│   │   │   │   └── 409ad871-75ba-3dbd-b116-807d64800e7d.json
+│   │   │   ├── data
+│   │   │   │   ├── raids.dat
+│   │   │   │   └── random_sequences.dat
+│   │   │   ├── datapacks
+│   │   │   ├── entities
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── icon.png
+│   │   │   ├── level.dat
+│   │   │   ├── level.dat_old
+│   │   │   ├── playerdata
+│   │   │   │   └── 409ad871-75ba-3dbd-b116-807d64800e7d.dat
+│   │   │   ├── region
+│   │   │   │   ├── r.-1.-1.mca
+│   │   │   │   ├── r.-1.0.mca
+│   │   │   │   ├── r.-2.-1.mca
+│   │   │   │   ├── r.-2.0.mca
+│   │   │   │   ├── r.0.-1.mca
+│   │   │   │   └── r.0.0.mca
+│   │   │   ├── session.lock
+│   │   │   └── stats
+│   │   │       └── 409ad871-75ba-3dbd-b116-807d64800e7d.json
+│   │   └── New World (9)
+│   │       ├── DIM-1
+│   │       │   └── data
+│   │       │       └── raids.dat
+│   │       ├── DIM1
+│   │       │   └── data
+│   │       │       └── raids_end.dat
+│   │       ├── advancements
+│   │       │   └── 469ed5b0-d521-3c7e-a5b2-0fa0ad8523cf.json
+│   │       ├── data
+│   │       │   └── raids.dat
+│   │       ├── datapacks
+│   │       ├── entities
+│   │       │   ├── r.-1.-1.mca
+│   │       │   ├── r.-1.0.mca
+│   │       │   ├── r.0.-1.mca
+│   │       │   └── r.0.0.mca
+│   │       ├── icon.png
+│   │       ├── level.dat
+│   │       ├── level.dat_old
+│   │       ├── playerdata
+│   │       │   ├── 469ed5b0-d521-3c7e-a5b2-0fa0ad8523cf.dat
+│   │       │   └── 469ed5b0-d521-3c7e-a5b2-0fa0ad8523cf.dat_old
+│   │       ├── region
+│   │       │   ├── r.-1.-1.mca
+│   │       │   ├── r.-1.0.mca
+│   │       │   ├── r.0.-1.mca
+│   │       │   └── r.0.0.mca
+│   │       ├── session.lock
+│   │       └── stats
+│   │           └── 469ed5b0-d521-3c7e-a5b2-0fa0ad8523cf.json
+│   ├── sequencer_exports
+│   │   ├── preset_1_1212huihui_preset_20250819_172711.json
+│   │   ├── preset_1_1212huihui_preset_20250820_000346.json
+│   │   ├── preset_1_1_123434r3cddv_preset_20250819_153621.json
+│   │   ├── preset_1_1_1_selection_20250819_150450.json
+│   │   ├── preset_1_1_preset_20250819_150443.json
+│   │   ├── preset_asdsf1_1_preset_20250819_181016.json
+│   │   ├── preset_asdsf1_1_preset_20250820_000334.json
+│   │   ├── preset_asdsf1_1_preset_20250820_001222.json
+│   │   ├── preset_asdsf1_1_selection_20250820_000333.json
+│   │   ├── preset_asdsf1_1_selection_20250820_001256.json
+│   │   └── preset_asdsf1_1_selection_20250820_001300.json
+│   └── usercache.json
+└── src
+    ├── client
+    │   ├── java
+    │   │   └── seq
+    │   │       └── sequencermod
+    │   │           ├── SequencerModDataGenerator.java
+    │   │           ├── client
+    │   │           │   ├── gui
+    │   │           │   │   └── SequencerScreen.java
+    │   │           │   ├── morph
+    │   │           │   │   ├── MorphClientTicker.java
+    │   │           │   │   └── MorphManagerClient.java
+    │   │           │   ├── player
+    │   │           │   │   └── SimpleSequencePlayerClient.java
+    │   │           │   ├── storage
+    │   │           │   │   └── PresetStorage.java
+    │   │           │   └── ui
+    │   │           │       ├── PresetStorage.java
+    │   │           │       ├── SequencePreset.java
+    │   │           │       ├── SequencerMainScreen.java
+    │   │           │       └── SimpleSequencePlayerClient.java
+    │   │           ├── commander
+    │   │           │   └── command
+    │   │           │       └── ForIncCommand.java
+    │   │           ├── core
+    │   │           │   ├── client
+    │   │           │   │   └── SequencerModClient.java
+    │   │           │   ├── gui
+    │   │           │   │   ├── GuiElement.java
+    │   │           │   │   ├── GuiModelRenderer.java
+    │   │           │   │   ├── GuiPanelBase.java
+    │   │           │   │   ├── GuiScreenBase.java
+    │   │           │   │   └── GuiScrollElement.java
+    │   │           │   └── network
+    │   │           │       └── CoreClientNetwork.java
+    │   │           ├── emote
+    │   │           │   └── client
+    │   │           │       └── gui
+    │   │           │           └── GuiEmotesScreen.java
+    │   │           ├── extendedreach
+    │   │           │   └── ExtendedReachClient.java
+    │   │           ├── mixin
+    │   │           │   ├── client
+    │   │           │   │   ├── ExampleClientMixin.java
+    │   │           │   │   ├── extendedreach
+    │   │           │   │   │   ├── ClientPlayerInteractionManagerMixin.java
+    │   │           │   │   │   └── GameRendererMixin.java
+    │   │           │   │   └── morph
+    │   │           │   │       └── PlayerEntityRendererWrapMixin.java
+    │   │           │   ├── morph
+    │   │           │   │   ├── EntityRenderDispatcherMixin.java
+    │   │           │   │   └── LivingEntityRendererMixin.java
+    │   │           │   ├── render
+    │   │           │   │   ├── DebugCancelRendererMixin.java
+    │   │           │   │   ├── LivingEntityRendererProbeMixin.java
+    │   │           │   │   └── PlayerEntityRendererMixin.java
+    │   │           │   └── ui
+    │   │           │       └── TitleScreenMixin.java
+    │   │           ├── morph
+    │   │           │   └── client
+    │   │           │       ├── gui
+    │   │           │       │   └── GuiCreativeMorphsScreen.java
+    │   │           │       └── render
+    │   │           │           └── PlayerRendererWrapper.java
+    │   │           └── net
+    │   │               ├── SequencerNetClient.java
+    │   │               └── SequencerNetworkingClient.java
+    │   └── resources
+    │       └── sequencermod.client.mixins.json
+    └── main
+        ├── java
+        │   └── seq
+        │       └── sequencermod
+        │           ├── SequencePreset.java
+        │           ├── annotations
+        │           │   └── ParametersAreNonnullByDefault.java
+        │           ├── betterlights
+        │           │   ├── block
+        │           │   │   ├── GlowingBricksBlock.java
+        │           │   │   ├── LightBlock.java
+        │           │   │   ├── LightProviderBlock.java
+        │           │   │   └── package-info.java
+        │           │   ├── blockentity
+        │           │   │   ├── LampLightBlockEntity.java
+        │           │   │   └── package-info.java
+        │           │   └── registry
+        │           │       ├── BetterLightsRegistry.java
+        │           │       └── package-info.java
+        │           ├── blockbuster
+        │           │   ├── api
+        │           │   │   ├── Model.java
+        │           │   │   └── ModelPack.java
+        │           │   ├── client
+        │           │   │   └── gui
+        │           │   │       ├── GuiModelEditorPanel.java
+        │           │   │       └── GuiRecordingEditorPanel.java
+        │           │   ├── network
+        │           │   │   ├── BbPackets.java
+        │           │   │   ├── ProfilesPacket.java
+        │           │   │   ├── RecordUpdatePacket.java
+        │           │   │   ├── RequestLengthPacket.java
+        │           │   │   ├── SceneControlPacket.java
+        │           │   │   ├── SceneLengthPacket.java
+        │           │   │   └── package-info.java
+        │           │   ├── particles
+        │           │   │   └── GuiSnowstormEditor.java
+        │           │   └── timeline
+        │           │       ├── GuiRecordTimeline.java
+        │           │       └── package-info.java
+        │           ├── chameleon
+        │           │   ├── animation
+        │           │   │   ├── ActionConfig.java
+        │           │   │   ├── ActionsConfig.java
+        │           │   │   └── package-info.java
+        │           │   ├── api
+        │           │   │   └── ChameleonFactory.java
+        │           │   ├── molang
+        │           │   │   └── MolangParser.java
+        │           │   └── network
+        │           │       ├── ChameleonPackets.java
+        │           │       ├── ModelsPacket.java
+        │           │       ├── RequestModelsPacket.java
+        │           │       └── SyncActionsPacket.java
+        │           ├── commander
+        │           │   ├── command
+        │           │   │   ├── ForInCommand.java
+        │           │   │   └── package-info.java
+        │           │   └── preproc
+        │           │       └── CommandPreprocessor.java
+        │           ├── core
+        │           │   ├── SequencerMod.java
+        │           │   ├── config
+        │           │   │   ├── ConfigKey.java
+        │           │   │   ├── ConfigManager.java
+        │           │   │   └── PermissionFactory.java
+        │           │   ├── network
+        │           │   │   ├── CoreClientHandlers.java
+        │           │   │   ├── CoreNetwork.java
+        │           │   │   ├── CorePackets.java
+        │           │   │   ├── CoreServerHandlers.java
+        │           │   │   ├── IByteBufSerializable.java
+        │           │   │   ├── INbtSerializable.java
+        │           │   │   └── package-info.java
+        │           │   └── utils
+        │           │       ├── ColorUtils.java
+        │           │       ├── InterpolationUtils.java
+        │           │       ├── JsonUtils.java
+        │           │       ├── MathUtils.java
+        │           │       ├── ResourceUtils.java
+        │           │       └── package-info.java
+        │           ├── emote
+        │           │   ├── bobj
+        │           │   │   ├── BOBJData.java
+        │           │   │   ├── BOBJLoader.java
+        │           │   │   └── package-info.java
+        │           │   └── network
+        │           │       ├── ClientToServerPlayEmotePacket.java
+        │           │       ├── EmoteGameModePacket.java
+        │           │       ├── EmotePackets.java
+        │           │       ├── ServerToClientBroadcastEmotePacket.java
+        │           │       └── package-info.java
+        │           ├── extendedreach
+        │           │   ├── BlockReach.java
+        │           │   ├── config
+        │           │   │   ├── ExtendedReachConfig.java
+        │           │   │   └── package-info.java
+        │           │   ├── network
+        │           │   │   └── ExtendedReachPackets.java
+        │           │   └── package-info.java
+        │           ├── mixin
+        │           │   ├── ExampleMixin.java
+        │           │   ├── PlayerEntityComponentDataMixin.java
+        │           │   └── extendedreach
+        │           │       ├── ServerPlayNetworkHandlerMixin.java
+        │           │       └── ServerPlayerInteractionManagerMixin.java
+        │           ├── morph
+        │           │   ├── api
+        │           │   │   ├── ICosmeticComponent.java
+        │           │   │   ├── IModelRendererComponent.java
+        │           │   │   ├── IMorphingComponent.java
+        │           │   │   ├── Morph.java
+        │           │   │   ├── MorphManager.java
+        │           │   │   ├── MorphUtils.java
+        │           │   │   └── package-info.java
+        │           │   ├── client
+        │           │   │   └── KeyboardHandler.java
+        │           │   ├── network
+        │           │   │   ├── ClientToServerRequestListPacket.java
+        │           │   │   ├── ClientToServerSelectMorphPacket.java
+        │           │   │   ├── NetIds.java
+        │           │   │   ├── ServerToClientApplyMorphPacket.java
+        │           │   │   ├── ServerToClientBlacklistPacket.java
+        │           │   │   ├── ServerToClientSyncSettingsPacket.java
+        │           │   │   └── package-info.java
+        │           │   └── storage
+        │           │       ├── CosmeticComponentImpl.java
+        │           │       ├── ModelRendererComponentImpl.java
+        │           │       ├── MorphingComponentImpl.java
+        │           │       └── package-info.java
+        │           ├── net
+        │           │   ├── SequencerNet.java
+        │           │   └── SequencerNetworking.java
+        │           └── sequencer
+        │               ├── Sequence.java
+        │               ├── SequenceJsonLoader.java
+        │               ├── SequenceRegistry.java
+        │               └── SequenceRunnerManager.java
+        └── resources
+            ├── assets
+            │   └── sequencermod
+            │       ├── blockstates
+            │       │   └── glowing_bricks.json
+            │       ├── icon.png
+            │       ├── lang
+            │       │   └── en_us.json
+            │       └── models
+            │           ├── block
+            │           │   └── glowing_bricks.json
+            │           └── item
+            │               └── glowing_bricks.json
+            ├── data
+            │   └── sequencermod
+            │       ├── loot_tables
+            │       │   └── blocks
+            │       │       └── glowing_bricks.json
+            │       ├── recipes
+            │       │   └── glowing_bricks.json
+            │       └── sequences
+            │           ├── demo_basic.json
+            │           └── zombie_then_spider.json
+            ├── fabric.mod.json
+            ├── log4j2.xml
+            ├── pack.mcmeta
+            └── sequencermod.mixins.json
